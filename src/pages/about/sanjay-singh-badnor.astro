@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const person = {
+  name: 'Sanjay Singh Badnor',
+  image: '/assets/sanjay-singh-badnor.png',
+  bio: 'Sanjay has had a long association with the hospitality and the travel trade. After having completed his Hotel Management with the Taj Group of Hotels, Sanjay had brief stints at the Taj Palace Hotel and the ITC Welcome group\'s Hotel Maurya Sheraton in New Delhi. It was after this that he switched over to become a freelance travel writer and a photojournalist.\n' +
+    'Sanjay has also authored a coffee table book on Rajasthan and been a stringer with the Times of India. He has also worked extensively with Lonely Planet and travel portals such as Outlook Traveller.com, Rediff.com and Traveljini.com. He has been the photographer for \'Beyond the Royal Veil\' an Australian television documentary on Indian Royalty.\n' +
+    'Although widely traveled throughout the country, Sanjay confesses to a decided passion for his native desert state of Rajasthan. He currently operates a boutique, heritage homestay in Ajmer, Rajasthan catering to the needs of the niche traveller.\n' +
+    'Sanjay who is Ambika\'s cousin belongs to the aristocratic family of Badnor in Rajasthan. The Badnor Nobles trace their ancestry back to the Rathore rulers of Marwar and belong to the Sun dynasty.'
+}
+---
+
+<Layout title={person.name}>
+  <div class="flex flex-col gap-4 w-full items-center justify-center px-10">
+    <img src={person.image} alt={person.name} class="rounded-full w-80"/>
+    <h2 class="font-black text-2xl">{person.name}</h2>
+    <p class="px-10 lg:px-20 text-justify font-light">{person.bio}</p>
+  </div>
+</Layout>
