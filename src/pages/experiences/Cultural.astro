@@ -1,0 +1,26 @@
+---
+
+
+
+import Layout from '../../layouts/Layout.astro';
+
+
+const images = [
+  { src: '/assets/CJ 1.jpg', alt: 'Cultural Journey1' },
+  { src: '/assets/CJ 2 - Young musician 1.jpg', alt: 'Cultural Journey2' },
+];
+
+---
+
+<Layout
+  description="Find more our history, values, mission and more. We are on a mission to help a select few explore the rich history of India."
+  title="About · Stone"
+>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
+  {images.map(image => (
+    <div class="flex flex-col items-center">
+   <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
+</div>
+    ))}
+
+</Layout>
