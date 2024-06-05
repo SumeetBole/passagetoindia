@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 #IDE folder
 .idea/
+
+# Image templates
+*.afdesign

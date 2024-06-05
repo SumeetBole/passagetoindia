@@ -39,7 +39,7 @@ const links = [
   :class="{ 'bg-primary-500/10 dark:bg-primary-400/10': open, 'bg-primary-50 dark:bg-primary-950': !(open) }"
 >
   <div
-    class="mx-auto flex max-w-2xl items-center justify-between px-4 py-4 sm:px-6 sm:py-6 lg:max-w-7xl lg:px-8"
+    class="mx-auto flex max-w-3xl items-center justify-between px-4 py-4 sm:px-6 sm:py-6 lg:max-w-7xl lg:px-8"
   >
     <!-- Brand logo -->
     <div class="flex">
@@ -49,11 +49,11 @@ const links = [
       >
         <span class="sr-only">Stone</span>
         <img
-          class="h-8 w-auto"
-          width="65"
-          height="40"
-          src='/assets/logo-inverted.svg'
-          :src="$store.theme.isDark ? '/assets/logo-inverted.svg' : '/assets/logo.svg'"
+          class="h-14 w-auto"
+          width={80}
+          height={80}
+          src='/assets/logo.png'
+          :src="$store.theme.isDark ? '/assets/logo.png' : '/assets/logo.png'"
           alt="Stone"
         />
       </a>
@@ -63,11 +63,17 @@ const links = [
       {
         links.map((link) => (
           <a
+            x-data="{highlighted : link.href === location.pathname}"
             href={link.href}
             class="hidden text-primary-950 dark:text-primary-200 group lg:inline-flex py-6 text-xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8"
           >
             <div class="group-focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 flex flex-1 items-center justify-between rounded-3xl group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2">
-              <span class="group-hover:underline">{link.name}</span>
+              <span
+                class={"group-hover:underline"}
+                :class="highlighted ? 'font-bold text-2xl' : 'font-normal'"
+              >
+                {link.name}
+              </span>
             </div>
           </a>
         ))
@@ -125,7 +131,7 @@ const links = [
         <span class="sr-only">Toggle menu</span>
         <svg
           x-cloak
-          class="h-8 w-8"
+          class="h-14 w-14"
           :class="{ 'hidden': open, 'block': !(open) }"
           xmlns="http://www.w3.org/2000/svg"
           fill="currentColor"
@@ -136,7 +142,7 @@ const links = [
         </svg>
         <svg
           x-cloak
-          class="h-8 w-8"
+          class="h-14 w-14"
           :class="{ 'block': open, 'hidden': !(open) }"
           xmlns="http://www.w3.org/2000/svg"
           fill="currentColor"

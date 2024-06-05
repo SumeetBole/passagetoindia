@@ -19,7 +19,7 @@ module.exports = {
       primary: colors.stone,
     },
     fontFamily: {
-      sans: ['Inter', 'sans-serif'],
+      sans: ['Crimson Pro','Playfair Display', 'sans-serif'],
     },
     fontSize: {
       xs: ['0.75rem', '1rem'],
@@ -33,5 +33,11 @@ module.exports = {
       '5xl': ['3rem', '3.5rem'],
       '6xl': ['3.75rem', '4.25rem'],
     },
+    extend: {
+      aspectRatio: {
+        '4/3': '4 / 3',
+        '16/10': '16 / 10',
+      },
+    }
   },
 };
