@@ -1,47 +1,40 @@
 ---
-
-import Layout from '../layouts/Layout.astro';
-
+import Layout from '../../layouts/Layout.astro';
 
 const images = [
-  { src: '/assets/H&A Main.jpg', alt: 'History and Architecture' , href:'/H&A'  },
-  { src: '/assets/WL Main (1).jpg', alt: 'Wildlife Safaris', href:'/Wildlife' },
-  { src: '/assets/QQ Main.jpg', alt: 'Quiet Quests', href:'/Quiet'},
-  { src: '/assets/SS Main - Ranakpur 1.jpg', alt: 'Sacred Steps', href:'/Sacred' },
-  { src: '/assets/CJ Main.jpg', alt: 'Cultural Journeys', href:'/Cultural' },
-  { src: '/assets/TT Main.jpg', alt: 'Tranquil Trails', href:'/Tranquil'},
+  { src: '/assets/experiences/history-and-architecture-main.jpg', alt: 'History and Architecture' , href:'/history-and-architecture'  },
+  { src: '/assets/experiences/wildlife-safaris-main.jpg', alt: 'Wildlife Safaris', href:'/wildlife-safaris' },
+  { src: '/assets/experiences/quite-quest-main.jpg', alt: 'Quiet Quests', href:'/quite-quest'},
+  { src: '/assets/experiences/sacred-steps-main.jpg', alt: 'Sacred Steps', href:'/sacred-steps' },
+  { src: '/assets/experiences/cultural-journey-main.jpg', alt: 'Cultural Journeys', href:'/cultural-journey' },
+  { src: '/assets/experiences/tranquil-trails-main.jpg', alt: 'Tranquil Trails', href:'/tranquil-trails'},
 ];
 
 ---
 
 <Layout
   description="Find the pricing plan that best fits your needs. Plans include seats, projects, support and more"
-  title="Pricing · Stone"
+  title="Experiences"
 >
-<div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
-  <div class="flex flex-col gap-4 sm:gap-6">
-    <h1 class="text-4xl font-medium sm:text-5xl lg:text-6xl mt-20">Experiences</h1>
-    <p class=" flex justify-center text-primary-950/70 dark:text-primary-200/70 text-lg px-6 sm:text-xl">
-     Benefit from our profound expertise, wide-ranging connections, and dedication to crafting authentic, personalized travel experiences.
-     Whether it's bonding with your children on a unique family adventure, exploring india with unparalleled elegance, or discovering a hidden gem that speaks to your soul, trust us to ensure your 
-     journey is truly transformative, fulfilling, and unforgettable.
-    </p>
-    <h1 class="text-3xl font-medium tracking-tight sm:text-5xl lg:text-6xl mt-24">Unique Travel Experiences</h1>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
-      {images.map(image => (
-        <div class="flex flex-col items-center">
-          <a 
-          href={"/experience"+image.href}>
-          <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
-        </a>
-          <span class=" flex flex-col items-center mt-2 text-lg font-medium">{image.alt}</span>
-      
-        </div>
-        
-      ))}
-       
+  <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
+    <div class="flex flex-col gap-4 sm:gap-6">
+      <h1 class="text-4xl font-medium sm:text-5xl lg:text-6xl mt-20">Experiences</h1>
+      <p class=" flex justify-center text-primary-950/70 dark:text-primary-200/70 text-lg px-6 sm:text-xl">
+       Benefit from our profound expertise, wide-ranging connections, and dedication to crafting authentic, personalized travel experiences.
+       Whether it's bonding with your children on a unique family adventure, exploring india with unparalleled elegance, or discovering a hidden gem that speaks to your soul, trust us to ensure your
+       journey is truly transformative, fulfilling, and unforgettable.
+      </p>
+      <h1 class="text-3xl font-medium tracking-tight sm:text-5xl lg:text-6xl mt-24">Unique Travel Experiences</h1>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
+        {images.map(image => (
+          <div class="flex flex-col items-center">
+            <a href={"/experience"+image.href}>
+              <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
+            </a>
+            <span class=" flex flex-col items-center mt-2 text-lg font-medium">{image.alt}</span>
+          </div>
+        ))}
+      </div>
     </div>
-
   </div>
-</div>
 </Layout>
