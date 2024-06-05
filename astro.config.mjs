@@ -2,10 +2,12 @@ import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import compress from 'astro-compress';
 
+import alpinejs from "@astrojs/alpinejs";
+
 // https://astro.build/config
 export default defineConfig({
   experimental: {
-    viewTransitions: true,
+    viewTransitions: true
   },
-  integrations: [tailwind(), compress()],
+  integrations: [tailwind(), compress(), alpinejs()]
 });
