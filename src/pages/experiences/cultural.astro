@@ -1,26 +1,32 @@
 ---
 
-
-
 import Layout from '../../layouts/Layout.astro';
-
+import { Image } from "astro:assets"
 
 const images = [
-  { src: '/assets/CJ 1.jpg', alt: 'Cultural Journey1' },
-  { src: '/assets/CJ 2 - Young musician 1.jpg', alt: 'Cultural Journey2' },
+  { src: '/cultural-journey-mart.webp', alt: 'Mart' },
+  { src: '/cultural-journey-musician.webp', alt: 'Musicians' },
 ];
 
 ---
 
 <Layout
-  description="Find more our history, values, mission and more. We are on a mission to help a select few explore the rich history of India."
-  title="About · Stone"
+  title="Experiences | Cultural Journey"
+  description="Cultural Journey connects travelers with local experiences and activities. We offer a wide range of experiences that are designed to help you explore the local culture and traditions of the places you visit."
 >
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
-  {images.map(image => (
-    <div class="flex flex-col items-center">
-   <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
-</div>
-    ))}
-
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
+    {
+      images.map(image => (
+      <div class="flex flex-col items-center">
+        <Image
+          src={"/assets/experiences" + image.src}
+          alt={image.alt}
+          width={640}
+          height={500}
+          class="w-full h-auto object-cover rounded-lg "
+        />
+      </div>
+      ))
+    }
+  </div>
 </Layout>

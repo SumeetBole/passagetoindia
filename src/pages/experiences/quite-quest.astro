@@ -1,26 +1,32 @@
 ---
 
-
-
 import Layout from '../../layouts/Layout.astro';
-
+import { Image } from "astro:assets"
 
 const images = [
-  { src: '/assets/QQ 1 - BACKWATERS.jpg', alt: 'Quiet1' },
-  { src: '/assets/QQ 2 - Backwateers.jpg', alt: 'Quiet2' },
+  { src: '/quite-quest-backwaters-1.webp', alt: 'Backwaters 1' },
+  { src: '/quite-quest-backwaters-2.webp', alt: 'Backwaters 2' },
 ];
 
 ---
 
 <Layout
-  description="Find more our history, values, mission and more. We are on a mission to help a select few explore the rich history of India."
-  title="About · Stone"
+  title="Experiences | Quite Quests"
+  description="Explore our experiences and tours. From cultural journeys to culinary adventures, we have something for everyone."
 >
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
-  {images.map(image => (
-    <div class="flex flex-col items-center">
-   <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
-</div>
-    ))}
-
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
+    {
+      images.map(image => (
+        <div class="flex flex-col items-center">
+          <Image
+            src={"/assets/experiences" + image.src}
+            alt={image.alt}
+            width={640}
+            height={500}
+            class="w-full h-auto object-cover rounded-lg "
+          />
+        </div>
+      ))
+    }
+  </div>
 </Layout>

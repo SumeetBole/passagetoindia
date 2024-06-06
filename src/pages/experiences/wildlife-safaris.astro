@@ -1,26 +1,32 @@
 ---
 
-
-
 import Layout from '../../layouts/Layout.astro';
-
+import { Image } from "astro:assets"
 
 const images = [
-  { src: '/assets/WL 1 (1).jpg', alt: 'Wildlife Safaris1' },
-  { src: '/assets/WL 2 (1).jpg', alt: 'Wildlife Safaris2' },
+  { src: '/wildlife-safaris-tiger.webp', alt: 'Cultural Journey Mart' },
+  { src: '/wildlife-safaris-birds.webp', alt: 'Cultural Journey Musician' },
 ];
 
 ---
 
 <Layout
-  description="Find more our history, values, mission and more. We are on a mission to help a select few explore the rich history of India."
-  title="About · Stone"
+  description="Explore the wildlife of India with Cultural Journey Mart. We offer wildlife safaris, bird watching tours, and more. Book your wildlife experience today!"
+  title="Experiences | Wildlife"
 >
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
-  {images.map(image => (
-    <div class="flex flex-col items-center">
-   <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
-</div>
-    ))}
-
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
+    {
+      images.map(image => (
+        <div class="flex flex-col items-center">
+          <Image
+            src={"/assets/experiences" + image.src}
+            alt={image.alt}
+            width={640}
+            height={500}
+            class="w-full h-auto object-cover rounded-lg "
+          />
+        </div>
+      ))
+    }
+  </div>
 </Layout>

@@ -1,11 +1,13 @@
 ---
+import { Image } from "astro:assets"
+
 const images = [
-  '/taj-mahal.jpg',
-  '/travelers.jpg',
-  '/ceremony.jpg',
-  '/maharajas.jpg',
-  '/wildlife.jpg',
-  '/tea-light.jpg',
+  '/taj-mahal.webp',
+  '/travelers.webp',
+  '/ceremony.webp',
+  '/maharajas.webp',
+  '/wildlife.webp',
+  '/tea-light.webp',
 ]
 ---
 
@@ -17,7 +19,7 @@ const images = [
     <div class="relative w-full h-full overflow-hidden rounded-lg bg-gray-900">
       {images.map(( image) => (
         <div class="hidden duration-700 ease-in-out" data-carousel-item>
-          <img src={"/assets/carousel"+image} width="1280" height="640" class="absolute block w-full h-full object-cover" alt="...">
+          <Image src={"/assets/carousel"+image} width="1280" height="640" class="absolute block w-full h-full object-cover" alt="..." />
         </div>
       ))}
     </div>

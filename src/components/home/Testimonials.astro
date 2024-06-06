@@ -3,21 +3,21 @@ const testimonials = [
   {
     name: 'Rebecca Hayes',
     description: 'Retiree From Davon, UK',
-    image: '/assets/testimonial-1.webp',
+    image: '/testimonial-1.webp',
     message:
       '“We had the best time of our lives and felt comfortable all along the way!”',
   },
   {
     name: 'Rosa and Mark Spencer',
     description: 'Couple from Manchester, UK',
-    image: '/assets/testimonial-2.webp',
+    image: '/testimonial-2.webp',
     message:
       '“I have never enjoyed a holiday more or learned so much about India before.”',
   },
   {
     name: 'Christina Upton',
     description: 'Lifelong traveller from Miami, FL',
-    image: '/assets/testimonial-3.webp',
+    image: '/testimonial-3.webp',
     message:
       '“Everything from the food, to the stay to the smiles that I will have on my face are a testimonial to Royal Routes”',
   },
@@ -53,7 +53,7 @@ const testimonials = [
                 <p>{testimonial.message}</p>
               </blockquote>
               <figcaption class="flex flex-col gap-4">
-                <img class="mx-auto h-8 w-8 rounded-full" src={testimonial.image} alt="" />
+                <img class="mx-auto h-8 w-8 rounded-full" src={"/assets/testimonials"+testimonial.image} alt="" />
                 <div class="text-center">
                   <div class="text-base font-medium">{testimonial.name}</div>
                   <div class="text-primary-950/70 dark:text-primary-200/70 text-sm">

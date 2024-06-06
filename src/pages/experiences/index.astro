@@ -1,13 +1,13 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-
+import { Image } from "astro:assets"
 const images = [
-  { src: '/assets/experiences/history-and-architecture-main.jpg', alt: 'History and Architecture' , href:'/history-and-architecture'  },
-  { src: '/assets/experiences/wildlife-safaris-main.jpg', alt: 'Wildlife Safaris', href:'/wildlife-safaris' },
-  { src: '/assets/experiences/quite-quest-main.jpg', alt: 'Quiet Quests', href:'/quite-quest'},
-  { src: '/assets/experiences/sacred-steps-main.jpg', alt: 'Sacred Steps', href:'/sacred-steps' },
-  { src: '/assets/experiences/cultural-journey-main.jpg', alt: 'Cultural Journeys', href:'/cultural-journey' },
-  { src: '/assets/experiences/tranquil-trails-main.jpg', alt: 'Tranquil Trails', href:'/tranquil-trails'},
+  { src: '/history-and-architecture-main.webp', alt: 'History and Architecture' , href:'/history-and-architecture'  },
+  { src: '/wildlife-safaris-main.webp', alt: 'Wildlife Safaris', href:'/wildlife-safaris' },
+  { src: '/quite-quest-main.webp', alt: 'Quiet Quests', href:'/quite-quest'},
+  { src: '/sacred-steps-main.webp', alt: 'Sacred Steps', href:'/sacred-steps' },
+  { src: '/cultural-journey-main.webp', alt: 'Cultural Journeys', href:'/cultural-journey' },
+  { src: '/tranquil-trails-main.webp', alt: 'Tranquil Trails', href:'/tranquil-trails'},
 ];
 
 ---
@@ -28,8 +28,8 @@ const images = [
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         {images.map(image => (
           <div class="flex flex-col items-center">
-            <a href={"/experience"+image.href}>
-              <img src={image.src} class="w-full h-auto object-cover rounded-lg " />
+            <a href={"/experiences"+image.href}>
+              <Image src={"/assets/experiences" + image.src} alt={image.alt} width={1792} height={1024} class="w-full h-auto object-cover rounded-lg " />
             </a>
             <span class=" flex flex-col items-center mt-2 text-lg font-medium">{image.alt}</span>
           </div>

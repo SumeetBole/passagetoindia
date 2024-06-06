@@ -7,7 +7,8 @@ import alpinejs from "@astrojs/alpinejs";
 // https://astro.build/config
 export default defineConfig({
   experimental: {
-    viewTransitions: true
+    viewTransitions: true,
+    assets: true
   },
   integrations: [tailwind(), compress(), alpinejs()]
 });
