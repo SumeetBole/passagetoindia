@@ -1,4 +1,6 @@
 ---
+import { Image } from "astro:assets";
+
 const links = [
   {
     ref: '01',
@@ -7,28 +9,33 @@ const links = [
   },
   {
     ref: '02',
-    name: 'About',
-    href: '/about',
-  },
-  {
-    ref: '03',
     name: 'Experiences',
     href: '/experiences',
   },
   {
+    ref: '03',
+    name: 'About',
+    href: '/about',
+  },
+  {
     ref: '04',
+    name: 'Contact',
+    href: '/contact',
+  },
+  {
+    ref: '05',
     name: 'Destinations',
     href: '/destinations',
   },
   {
-    ref: '05',
+    ref: '06',
     name: 'Travel Information',
     href: '/travel-info',
   },
   {
-    ref: '06',
-    name: 'Contact',
-    href: '/contact',
+    ref: '07',
+    name: 'Blogs',
+    href: '/blogs',
   },
 ];
 ---
@@ -45,25 +52,30 @@ const links = [
     <div class="flex">
       <a
         href="/"
-        class="focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 rounded-md focus-visible:outline focus-visible:outline-2"
+        class="flex flex-row items-center justify-start gap-4 focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 rounded-md focus-visible:outline focus-visible:outline-2"
       >
-        <span class="sr-only">Stone</span>
-        <img
+        <Image
           class="h-14 w-auto"
           width={80}
           height={80}
           src='/assets/logo.png'
           alt="Stone"
         />
+        <div class="flex flex-col tracking-tight text-xl leading-8 gap-0">
+          <p>Passages to</p>
+          <p class="text-2xl font-secondary font-bold tracking-widest bg-gradient-to-r from-orange-400 via-white to-green-900 inline-block text-transparent bg-clip-text drop-shadow-[0_1.2px_1.2px_rgba(0,0,0,0.5)]">INDIA</p>
+        </div>
       </a>
     </div>
 
-    <div class="flex justify-center gap-8">
+    <!-- Navigation -->
+
+    <div class="hidden lg:inline-flex justify-center gap-8">
       {
-        links.map((link) => (
+        links.slice(0,4).map((link) => (
           <a
             href={link.href}
-            class="hidden text-primary-950 dark:text-primary-200 group lg:inline-flex py-6 text-xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8"
+            class="text-primary-950 dark:text-primary-200 group py-6 text-xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8"
           >
             <div class="group-focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 flex flex-1 items-center justify-between rounded-3xl group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2">
               <span
@@ -75,7 +87,45 @@ const links = [
           </a>
         ))
       }
+      <div x-data="{ open: false }">
+
+        <button
+          @click="open = !open"
+          class="flex flex-row items-center hover:underline text-primary-950 dark:text-primary-200 group py-6 text-xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8"
+        >
+          Menu
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24">
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8 10l4 4l4-4" />
+          </svg>
+        </button>
+
+        <ul
+          x-show="open"
+          @click.away="open = false"
+          class="absolute z-50 bg-primary-50 dark:bg-black px-4 pb-4 rounded-lg"
+        >
+          {
+            links.slice(4).map((link) => (
+              <li>
+                <a
+                  href={link.href}
+                  class="text-primary-950 dark:text-primary-200 group text-xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8"
+                >
+                  <div class="group-focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 flex flex-1 items-center justify-between rounded-3xl group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2">
+                    <span
+                      class={"group-hover:underline"}
+                    >
+                      {link.name}
+                    </span>
+                  </div>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
     </div>
+
 
     <!-- Actions -->
     <div class="-mr-2 flex items-center space-x-2 sm:space-x-3">
@@ -178,7 +228,8 @@ const links = [
       <!-- Navigation -->
       <nav class="divide-primary-900/10 dark:divide-primary-300/10 flex flex-col gap-1 divide-y">
         {
-          links.map((link) => (
+          links.map((link, index) => (
+
             <a
               href={link.href}
               class="text-primary-950 dark:text-primary-200 group inline-flex py-6 text-3xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8 sm:text-4xl"

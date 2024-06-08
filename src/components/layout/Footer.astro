@@ -110,13 +110,13 @@ const bottomLinks = [
         {
           bottomLinks.map((group) => (
             <div class="flex flex-col gap-4">
-              <p class="text-base font-medium">{group.header}</p>
-              <ul role="list" class="flex flex-col gap-3">
+              <p class="text-xl">{group.header}</p>
+              <ul role="list" class="flex flex-col gap-2">
                 {group.links.map((link) => (
                   <li>
                     <a
                       href={link.href}
-                      class="focus-visible:outline-primary-950 dark:focus-visible:outline-primary-200 inline-flex items-center gap-1 rounded-md text-base hover:underline focus-visible:outline focus-visible:outline-2"
+                      class="text-primary-950/70 dark:text-primary-200/70 focus-visible:outline-primary-950 dark:focus-visible:outline-primary-200 inline-flex items-center rounded-md text-lg hover:underline hover:text-[#476735] dark:hover:dark:text-[#C5DCA9] focus-visible:outline focus-visible:outline-2"
                       target={link.isExternal ? '_blank' : undefined}
                       rel={link.isExternal ? 'noopener' : undefined}
                     >

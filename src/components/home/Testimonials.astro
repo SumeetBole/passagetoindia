@@ -1,26 +1,18 @@
 ---
 const testimonials = [
   {
-    name: 'Rebecca Hayes',
-    description: 'Retiree From Davon, UK',
-    image: '/testimonial-1.webp',
+    name: ' Lady Phillipa Tait',
+    rate: 5,
     message:
-      '“We had the best time of our lives and felt comfortable all along the way!”',
+      '“ I want to thank you so very much for the wonderful holiday you and your family organized for us in Delhi & Rajasthan. I now have the most marvelous memories of India & the gorgeous variety of land, life, architecture & people. Everything was well organized by you, Ambika & Sanjay. You gave us a happy & healthy time together ”',
   },
   {
-    name: 'Rosa and Mark Spencer',
-    description: 'Couple from Manchester, UK',
-    image: '/testimonial-2.webp',
+    name: 'Anna Bidwill',
+    rate: 4,
     message:
-      '“I have never enjoyed a holiday more or learned so much about India before.”',
+      '“What a wonderful trip you all gave us. I am still raving to everyone about it, as it was so magical. We were looked after with care and attention at all stages of our travel, from the regular emails before departure right through our tour, to ensure that everything we needed was provided for. We would highly recommend a visit to Rajasthan with Royal Heritage Tours! Truly memorable.”',
   },
-  {
-    name: 'Christina Upton',
-    description: 'Lifelong traveller from Miami, FL',
-    image: '/testimonial-3.webp',
-    message:
-      '“Everything from the food, to the stay to the smiles that I will have on my face are a testimonial to Royal Routes”',
-  },
+
 ];
 ---
 
@@ -31,13 +23,13 @@ const testimonials = [
         Trusted by the largest companies in the world
       </h2>
       <div
-        class="divide-primary-900/10 dark:divide-primary-300/10 grid divide-y lg:grid-cols-3 lg:divide-x lg:divide-y-0"
+        class="divide-primary-900/10 dark:divide-primary-300/10 grid divide-y lg:grid-cols-2 lg:divide-x lg:divide-y-0"
       >
         {
           testimonials.map((testimonial) => (
             <figure class="mx-auto flex max-w-lg flex-col items-center gap-6 py-8 lg:px-8 lg:py-0">
               <div class="flex flex-row gap-2">
-                {[...Array(3)].map(() => (
+                {[...Array(testimonial.rate)].map(() => (
                   <svg
                     class="text-primary-600 dark:text-primary-400 h-6 w-6"
                     xmlns="http://www.w3.org/2000/svg"
@@ -52,15 +44,7 @@ const testimonials = [
               <blockquote class="text-primary-950/70 dark:text-primary-200/70 text-center text-lg italic leading-loose">
                 <p>{testimonial.message}</p>
               </blockquote>
-              <figcaption class="flex flex-col gap-4">
-                <img class="mx-auto h-8 w-8 rounded-full" src={"/assets/testimonials"+testimonial.image} alt="" />
-                <div class="text-center">
-                  <div class="text-base font-medium">{testimonial.name}</div>
-                  <div class="text-primary-950/70 dark:text-primary-200/70 text-sm">
-                    {testimonial.description}
-                  </div>
-                </div>
-              </figcaption>
+              <div class="text-base font-medium">{testimonial.name}</div>
             </figure>
           ))
         }

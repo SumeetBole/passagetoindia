@@ -1,0 +1,41 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { Image } from "astro:assets";
+
+const images = [
+  { src: '/rajasthan.jpg', alt: 'Rajasthan', href:'/Rajasthan' },
+  { src: '/gujarat.jpg', alt: 'Gujarat', href:'/Gujarat' },
+  { src: '/kerla.jpg', alt: 'Kerala', href:'/Kerala' },
+  { src: '/goa.jfif', alt: 'Goa', href:'/Goa' },
+  { src: '/kashmir.jpg', alt: 'Kashmir', href:'/Kashmir' },
+  { src: '/assam.jpg', alt: 'Assam', href:'/Assam' },
+];
+---
+
+<Layout
+  description="Find the pricing plan that best fits your needs. Plans include seats, projects, support and more"
+  title="Experiences"
+>
+  <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
+    <div class="flex flex-col gap-4 sm:gap-6">
+      <h1 class="text-3xl font-medium sm:text-5xl lg:text-4xl mt-20">Welcome to our blog</h1>
+      
+      <p class="flex justify-center text-primary-950/70 dark:text-primary-200/70 text-lg px-6 sm:text-xl">
+        Benefit from our profound expertise, wide-ranging connections, and dedication to crafting authentic, personalized travel experiences.
+        Whether it's bonding with your children on a unique family adventure, exploring India with unparalleled elegance, or discovering a hidden gem that speaks to your soul, trust us to ensure your
+        journey is truly transformative, fulfilling, and unforgettable.
+      </p>
+      <h1 class="text-left text-3xl font-medium tracking-tight sm:text-5xl lg:text-4xl mt-20 mb-2">Unique Travel Experiences</h1>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 space-y-10">
+        {images.map(image => (
+          <div class="flex flex-col items-center">
+            <a href={"/blogs" + image.href} class="w-full h-full flex flex-col">
+              <Image src={"/assets/blogs" + image.src} alt={image.alt} width={1792} height={1024} class="w-full h-64 object-cover rounded-lg flex-grow" />
+            </a>
+            <div class="flex justify-center mt-2 text-lg font-medium">{image.alt}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</Layout>

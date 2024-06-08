@@ -11,36 +11,101 @@ const images = [
 ]
 ---
 
-<div class="flex w-screen justify-center px-10">
+<div class="flex w-screen justify-center items-center bg-white">
+  <div class="flex w-full justify-center aspect-16/10 bg-[#894829]">
 
-  <div id="default-carousel" class="relative aspect-[16/10] w-[80%] md:[70%] h-auto" data-carousel="slide">
+    <div
 
-    <!-- Carousel wrapper -->
-    <div class="relative w-full h-full overflow-hidden rounded-lg bg-gray-900">
-      {images.map(( image) => (
-        <div class="hidden duration-700 ease-in-out" data-carousel-item>
-          <Image src={"/assets/carousel"+image} width="1280" height="640" class="absolute block w-full h-full object-cover" alt="..." />
-        </div>
-      ))}
+      x-data="{
+        slides: [
+          {
+            imgSrc: '/assets/carousel/taj-mahal.webp',
+            imgAlt: 'Taj Mahal'
+          },
+          {
+            imgSrc: '/assets/carousel/travelers.webp',
+            imgAlt: 'Travelers'
+          },
+          {
+            imgSrc: '/assets/carousel/ceremony.webp',
+            imageAlt: 'Ceremony'
+          },
+          {
+            imgSrc: '/assets/carousel/maharajas.webp',
+            imageAlt: 'Maharajas'
+          },
+          {
+            imgSrc: '/assets/carousel/wildlife.webp',
+            imageAlt: 'Wildlife'
+          },
+          {
+            imgSrc: '/assets/carousel/tea-light.webp',
+            imageAlt: 'Tea Light'
+          }
+        ],
+        currentSlideIndex: 1,
+        previous() {
+            if (this.currentSlideIndex > 1) {
+                this.currentSlideIndex = this.currentSlideIndex - 1
+            } else {
+                // If it's the first slide, go to the last slide
+                this.currentSlideIndex = this.slides.length
+            }
+        },
+        next() {
+            if (this.currentSlideIndex < this.slides.length) {
+                this.currentSlideIndex = this.currentSlideIndex + 1
+            } else {
+                // If it's the last slide, go to the first slide
+                this.currentSlideIndex = 1
+            }
+        },
+        startCarousel() {
+          setInterval(() => {
+            this.next();
+          }, 4000);
+        }
+      }"
+      x-init="startCarousel"
+      class="relative w-full overflow-hidden">
+
+      <!-- previous button -->
+      <button type="button" class="absolute left-5 top-1/2 z-20 flex rounded-full -translate-y-1/2 items-center justify-center p-2 text-slate-700 transition hover:bg-white/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:outline-offset-0 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:focus-visible:outline-blue-600" aria-label="previous slide" @click="previous()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="3rem" height="3rem" viewBox="0 0 24 24">
+          <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            <path d="m13 15l-3-3l3-3" />
+            <path d="M12 3c7.2 0 9 1.8 9 9s-1.8 9-9 9s-9-1.8-9-9s1.8-9 9-9" />
+          </g>
+        </svg>
+      </button>
+
+      <!-- next button -->
+      <button type="button" class="absolute right-5 top-1/2 z-20 flex rounded-full -translate-y-1/2 items-center justify-center p-2 text-slate-700 transition hover:bg-white/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:outline-offset-0 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:focus-visible:outline-blue-600" aria-label="next slide" @click="next()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="3rem" height="3rem" viewBox="0 0 24 24">
+          <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+            <path d="m11 9l3 3l-3 3" />
+            <path d="M12 3c7.2 0 9 1.8 9 9s-1.8 9-9 9s-9-1.8-9-9s1.8-9 9-9" />
+          </g>
+        </svg>
+      </button>
+
+      <!-- slides -->
+      <!-- Change min-h-[50svh] to your preferred height size -->
+      <div class="relative h-full w-full">
+        <template x-for="(slide, index) in slides">
+          <div x-cloak x-show="currentSlideIndex === index + 1" class="absolute inset-0" x-transition.opacity.duration.1000ms>
+
+            <img
+              class="absolute w-full h-full inset-0 object-cover text-slate-700 dark:text-slate-300"
+              :src="slide.imgSrc"
+              :alt="slide.imgAlt"
+            />
+          </div>
+        </template>
+      </div>
     </div>
-
-    <!-- Slider controls -->
-    <button type="button" class="absolute top-0 -start-10 md:-start-14 z-30 flex items-center justify-center h-full cursor-pointer group focus:outline-none" data-carousel-prev>
-        <span class="inline-flex items-center justify-center w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-gray-900/50 dark:bg-white/80 group-hover:bg-gray-900 dark:group-hover:bg-white group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-            <svg class="w-2 h-2 md:w-4 md:h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 1 1 5l4 4"/>
-            </svg>
-            <span class="sr-only">Previous</span>
-        </span>
-    </button>
-    <button type="button" class="absolute top-0 -end-10 md:-end-14 z-30 flex items-center justify-center h-full cursor-pointer group focus:outline-none" data-carousel-next>
-        <span class="inline-flex items-center justify-center w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-gray-900/50 dark:bg-white/80 group-hover:bg-gray-900 dark:group-hover:bg-white group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
-            <svg class="w-2 h-2 md:w-4 md:h-4 text-white dark:text-gray-800 rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
-                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m1 9 4-4-4-4"/>
-            </svg>
-            <span class="sr-only">Next</span>
-        </span>
-    </button>
   </div>
 </div>
+
+
 
