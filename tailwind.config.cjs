@@ -20,6 +20,7 @@ module.exports = {
     },
     fontFamily: {
       sans: ['David Libre', 'sans-serif'],
+      heading: ['Arapey', 'sans-serif'],
     },
     fontSize: {
       xs: ['0.875rem', '1.25rem'],

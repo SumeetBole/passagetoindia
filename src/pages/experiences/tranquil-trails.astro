@@ -4,8 +4,8 @@ import Layout from '../../layouts/Layout.astro';
 import { Image } from "astro:assets"
 
 const images = [
-  { src: 'tranquil-trails-main.webp', alt: 'Cultural Journey Mart' },
-  { src: 'tranquil-trails-tea-plantation.webp', alt: 'Cultural Journey Musician' },
+  { src: '/tranquil-trails-main.webp', alt: 'Main' },
+  { src: '/tranquil-trails-tea-plantation.webp', alt: 'Plantation' },
 ];
 
 ---
@@ -14,7 +14,7 @@ const images = [
   description="Experience the beauty with Tranquil Trails. Explore the culture, history, and nature of the island with our curated experiences."
   title="Experiences | Tranquil Trails"
 >
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
+  <div class="grid grid-cols-2 gap-8 mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
     {
       images.map(image => (
         <div class="flex flex-col items-center">

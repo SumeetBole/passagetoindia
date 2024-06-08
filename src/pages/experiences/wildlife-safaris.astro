@@ -4,8 +4,8 @@ import Layout from '../../layouts/Layout.astro';
 import { Image } from "astro:assets"
 
 const images = [
-  { src: '/wildlife-safaris-tiger.webp', alt: 'Cultural Journey Mart' },
-  { src: '/wildlife-safaris-birds.webp', alt: 'Cultural Journey Musician' },
+  { src: '/wildlife-safaris-tiger.webp', alt: 'Tiger' },
+  { src: '/wildlife-safaris-birds.webp', alt: 'Birds' },
 ];
 
 ---
@@ -14,7 +14,7 @@ const images = [
   description="Explore the wildlife of India with Cultural Journey Mart. We offer wildlife safaris, bird watching tours, and more. Book your wildlife experience today!"
   title="Experiences | Wildlife"
 >
-  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-4 mt-4 px-4">
+  <div class="grid grid-cols-2 gap-8 mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
     {
       images.map(image => (
         <div class="flex flex-col items-center">
