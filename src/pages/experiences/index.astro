@@ -2,12 +2,12 @@
 import Layout from '../../layouts/Layout.astro';
 import { Image } from "astro:assets"
 const images = [
-  { src: '/history-and-architecture-main.webp', alt: 'History and Architecture' , href:'/history-and-architecture'  },
-  { src: '/wildlife-safaris-main.webp', alt: 'Wildlife Safaris', href:'/wildlife-safaris' },
-  { src: '/quite-quest-main.webp', alt: 'Quiet Quests', href:'/quite-quest'},
-  { src: '/sacred-steps-main.webp', alt: 'Sacred Steps', href:'/sacred-steps' },
-  { src: '/cultural-journey-main.webp', alt: 'Cultural Journeys', href:'/cultural-journey' },
-  { src: '/tranquil-trails-main.webp', alt: 'Tranquil Trails', href:'/tranquil-trails'},
+  { src: '/experiences/history-and-architecture.webp', alt: 'History and Architecture' , href:'/history-and-architecture'  },
+  { src: '/experiences/wildlife-safaris.webp', alt: 'Wildlife Safaris', href:'/wildlife-safaris' },
+  { src: '/experiences/quite-quest.webp', alt: 'Quiet Quests', href:'/quite-quests'},
+  { src: '/experiences/sacred-steps.webp', alt: 'Sacred Steps', href:'/sacred-steps' },
+  { src: '/experiences/cultural-journey.webp', alt: 'Cultural Journeys', href:'/cultural-journey' },
+  { src: '/experiences/tranquil-trails.webp', alt: 'Tranquil Trails', href:'/tranquil-trails'},
 ];
 
 ---
@@ -27,12 +27,17 @@ const images = [
       <h1 class="text-3xl font-medium tracking-tight sm:text-5xl lg:text-6xl mt-24">Unique Travel Experiences</h1>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         {images.map(image => (
-          <div class="flex flex-col items-center">
-            <a href={"/experiences"+image.href}>
-              <Image src={"/assets/experiences" + image.src} alt={image.alt} width={1792} height={1024} class="w-full h-auto object-cover rounded-lg " />
-            </a>
-            <span class=" flex flex-col items-center mt-2 text-lg font-medium">{image.alt}</span>
-          </div>
+          <a href={"/experiences"+image.href} class="flex group flex-col items-center">
+            <div>
+              <Image
+                src={"/assets" + image.src}
+                alt={image.alt}
+                width={1792}
+                height={1024}
+                class="w-full h-auto object-cover rounded-lg " />
+            </div>
+            <span class="group-hover:underline flex flex-col items-center mt-2 text-xl font-medium">{image.alt}</span>
+          </a>
         ))}
       </div>
     </div>

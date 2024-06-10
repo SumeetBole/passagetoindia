@@ -39,16 +39,16 @@ const highlightsDescription = "From the majestic forts of Rajasthan to the iconi
 ---
 
 <Layout
-  title="Experiences | Cultural Journey"
-  description="Cultural Journey connects travelers with local experiences and activities. We offer a wide range of experiences that are designed to help you explore the local culture and traditions of the places you visit."
+  title="Experiences | History and Architecture"
+  description="History & Architecture"
 >
   <div class="flex relative w-full py-0 sm:py-4 text-center">
     <div class="flex mx-auto w-full text-center">
       <Image
         src={rootPath+heroImage.src}
         alt={heroImage.alt}
-        width={4746}
-        height={1964}
+        width={2373}
+        height={982}
         class="w-full h-auto object-cover brightness-[60%]"
       />
       <div class="absolute w-full text-white text-center top-[85%] left-1/2 transform -translate-x-1/2 -translate-y-1/2 ">
@@ -94,7 +94,7 @@ const highlightsDescription = "From the majestic forts of Rajasthan to the iconi
 
     <a href="#" class="flex overflow-x-scroll w-screen mt-10 mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
       <div class="flex gap-10 w-[100%] flex-nowrap my-4">
-        {images.map((image, index) => (
+        {images.map((image) => (
           <div class="w-screen inline-block">
             <Image
               src={rootPath+image.src}
