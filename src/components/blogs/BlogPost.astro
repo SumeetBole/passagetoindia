@@ -4,20 +4,30 @@
 import Layout from '../../layouts/Layout.astro';
 const { title, date, content, author } = Astro.props;
 
+// Extract the blog identifier from the URL
+const pathname = Astro.url.pathname;
+const blogIdentifier = pathname.split('/').pop(); // Get the last part of the URL
+const imageUrl = `/assets/blog/${blogIdentifier}.jpg`; // Construct the image URL as a relative path
+
+// Server-side log
+console.log(`Server-side Image URL: ${imageUrl}`);
 ---
 
-<Layout
-  title="Blogs"
->
+<Layout>
   <div class="text-center mb-8 py-2">
-    <img src="/assets/blogs/rajasthan.jpg" alt="Rajasthan" class="rounded-lg shadow-md mx-auto w-full sm:w-3/4 md:w-1/2 lg:w-1/3 h-auto" />
+    <img src={imageUrl} alt={blogIdentifier} class="rounded-lg shadow-md mx-auto w-full sm:w-3/4 md:w-1/2 lg:w-1/3 h-auto" />
   </div>
   <div class="blog-content text-center px-4 sm:px-6 lg:px-8">
     <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold mb-2">{title}</h1>
     <p class="mb-4 text-center"> 
       <time>{date}</time> <!-- Display date -->
-      <span class="ml-2 text-base sm:text-lg text-gray-600 text-center">by {author}</span> <!-- Display author with muted text -->
+      <span class="ml-2 text-base sm:text-lg text-gray-600 text-center"> {author}</span> <!-- Display author with muted text -->
     </p>
     <p class="prose prose-sm sm:prose lg:prose-lg mx-auto">{content}</p>
   </div>
+
+  <!-- Client-side log -->
+  <script>
+    console.log("Client-side Image URL: {imageUrl}");
+  </script>
 </Layout>

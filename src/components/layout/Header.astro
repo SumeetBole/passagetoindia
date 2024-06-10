@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 
+
 const links = [
   {
     ref: '01',
@@ -70,7 +71,7 @@ const links = [
 
     <!-- Navigation -->
 
-    <div class="hidden lg:inline-flex justify-center gap-8">
+    <div class="hidden lg:inline-flex justify-center gap-8 items-center">
       {
         links.slice(0,4).map((link) => (
           <a
@@ -87,6 +88,7 @@ const links = [
           </a>
         ))
       }
+      
       <div x-data="{ open: false }">
 
         <button
@@ -98,7 +100,7 @@ const links = [
             <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8 10l4 4l4-4" />
           </svg>
         </button>
-
+        
         <ul
           x-show="open"
           @click.away="open = false"
@@ -122,6 +124,18 @@ const links = [
               </li>
             ))
           }
+        </ul>
+      </div>
+      <div x-data="{ openLanguageDropdown: false }">
+        <button @click="openLanguageDropdown = !openLanguageDropdown">
+          <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em" viewBox="0 0 24 24" >
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m13 19l3.5-9l3.5 9m-6.125-2h5.25M3 7h7m0 0h2m-2 0c0 1.63-.793 3.926-2.239 5.655M7.5 6.818V5m.261 7.655C6.79 13.82 5.521 14.725 4 15m3.761-2.345L5 10m2.761 2.655L10.2 15" />
+          </svg>
+        </button>
+        <ul x-show="openLanguageDropdown" @click.away="openLanguageDropdown = false" class="absolute z-10 bg-white shadow-md rounded-md">
+          <li><a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-200">EN</a></li>
+          <li><a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-200">IT</a></li>
+          <!-- Add more language options as needed -->
         </ul>
       </div>
     </div>
