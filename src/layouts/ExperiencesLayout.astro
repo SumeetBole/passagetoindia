@@ -3,6 +3,27 @@
 import { Image } from "astro:assets"
 import Layout from './Layout.astro';
 
+interface Props {
+  slug: string
+  header: string
+  assetPath: string
+  heroImage: {
+    src: string
+    alt: string
+  }
+  heroTitle : string
+  heroSubtitle: string
+  title: string
+  description: string
+  highlightsDescription: string
+  images: {
+    src: string
+    alt: string
+    subtitle: string
+    place: string
+  }[]
+}
+
 const {
   slug,
   header,
