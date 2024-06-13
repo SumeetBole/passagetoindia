@@ -6,10 +6,6 @@ import alpinejs from "@astrojs/alpinejs";
 
 // https://astro.build/config
 export default defineConfig({
-  experimental: {
-    viewTransitions: true,
-    assets: true
-  },
   integrations: [tailwind(), compress(), alpinejs()],
   i18n: {
     defaultLocale: "en",
