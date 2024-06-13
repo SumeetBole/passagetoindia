@@ -47,7 +47,7 @@ const links = [
   :class="{ 'bg-primary-500/10 dark:bg-primary-400/10': open, 'bg-primary-50 dark:bg-primary-950': !(open) }"
 >
   <div
-    class="mx-auto flex max-w-3xl items-center justify-between px-4 py-4 sm:px-6 sm:py-6 lg:max-w-7xl lg:px-8"
+    class="mx-auto flex max-w-3xl items-center justify-between px-4 sm:px-6 lg:max-w-7xl lg:px-8"
   >
     <!-- Brand logo -->
     <div class="flex">
@@ -100,15 +100,14 @@ const links = [
             <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m8 10l4 4l4-4" />
           </svg>
         </button>
-        
         <ul
           x-show="open"
           @click.away="open = false"
-          class="absolute z-50 bg-primary-50 dark:bg-black px-4 pb-4 rounded-lg"
+          class="absolute flex-col border border-primary-300 dark:border-primary-700 z-50 bg-primary-50 dark:bg-primary-950 px-4 pt-4 pb-2 rounded-lg"
         >
           {
             links.slice(4).map((link) => (
-              <li>
+              <li class="pb-2">
                 <a
                   href={link.href}
                   class="text-primary-950 dark:text-primary-200 group text-xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8"
@@ -124,18 +123,6 @@ const links = [
               </li>
             ))
           }
-        </ul>
-      </div>
-      <div x-data="{ openLanguageDropdown: false }">
-        <button @click="openLanguageDropdown = !openLanguageDropdown">
-          <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em" viewBox="0 0 24 24" >
-            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m13 19l3.5-9l3.5 9m-6.125-2h5.25M3 7h7m0 0h2m-2 0c0 1.63-.793 3.926-2.239 5.655M7.5 6.818V5m.261 7.655C6.79 13.82 5.521 14.725 4 15m3.761-2.345L5 10m2.761 2.655L10.2 15" />
-          </svg>
-        </button>
-        <ul x-show="openLanguageDropdown" @click.away="openLanguageDropdown = false" class="absolute z-10 bg-white shadow-md rounded-md">
-          <li><a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-200">EN</a></li>
-          <li><a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-200">IT</a></li>
-          <!-- Add more language options as needed -->
         </ul>
       </div>
     </div>
@@ -243,7 +230,6 @@ const links = [
       <nav class="divide-primary-900/10 dark:divide-primary-300/10 flex flex-col gap-1 divide-y">
         {
           links.map((link) => (
-
             <a
               href={link.href}
               class="text-primary-950 dark:text-primary-200 group inline-flex py-6 text-3xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8 sm:text-4xl"

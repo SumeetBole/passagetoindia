@@ -1,10 +1,11 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { Image } from "astro:assets"
+
 const images = [
   { src: '/experiences/history-and-architecture.webp', alt: 'History and Architecture' , href:'/history-and-architecture'  },
   { src: '/experiences/wildlife-safaris.webp', alt: 'Wildlife Safaris', href:'/wildlife-safaris' },
-  { src: '/experiences/quite-quest.webp', alt: 'Quiet Quests', href:'/quite-quests'},
+  { src: '/experiences/quite-quests.webp', alt: 'Quiet Quests', href:'/quite-quests'},
   { src: '/experiences/sacred-steps.webp', alt: 'Sacred Steps', href:'/sacred-steps' },
   { src: '/experiences/cultural-journey.webp', alt: 'Cultural Journeys', href:'/cultural-journey' },
   { src: '/experiences/tranquil-trails.webp', alt: 'Tranquil Trails', href:'/tranquil-trails'},
@@ -13,7 +14,7 @@ const images = [
 ---
 
 <Layout
-  description="Find the pricing plan that best fits your needs. Plans include seats, projects, support and more"
+  description="Experience the best of India with our unique travel experiences. From wildlife safaris to cultural journeys, we offer a wide range of experiences to make your trip unforgettable."
   title="Experiences"
 >
   <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
@@ -27,7 +28,7 @@ const images = [
       <h1 class="text-3xl font-medium tracking-tight sm:text-5xl lg:text-6xl mt-24">Unique Travel Experiences</h1>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         {images.map(image => (
-          <a href={"/experiences"+image.href} class="flex group flex-col items-center">
+          <a href={"/experiences"+image.href} class="flex group flex-col items-center mb-8">
             <div>
               <Image
                 src={"/assets" + image.src}

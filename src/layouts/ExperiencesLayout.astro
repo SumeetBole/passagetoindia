@@ -21,7 +21,9 @@ interface Props {
     alt: string
     subtitle: string
     place: string
+    href?: string
   }[]
+
 }
 
 const {
@@ -92,21 +94,50 @@ const {
       </div>
     </div>
 
-    <a href="#" class="flex overflow-x-scroll w-screen mt-10 mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
-      <div class="flex gap-10 w-[100%] flex-nowrap my-4">
-        {images.map((image) => (
-          <div class="w-screen inline-block">
+    <!--Image of blogs-->
+    <div class="flex w-screen flex-col mt-10 mx-auto px-4 sm:px-6 lg:max-w-7xl lg:px-8">
+      <div class="flex flex-col lg:grid lg:grid-cols-3 gap-10 justify-center items-center lg:items-start">
+        {images.slice(0,3).map((image) => (
+          <a href={image.href ?? "#"} class="flex flex-col w-[80%] lg:w-full">
             <Image
               src={assetPath+image.src}
               alt={image.alt}
               width={366}
               height={463}
-              class="w-full h-auto rounded-lg" />
-            <div class="text-left text-xl text-primary-950/70 dark:text-primary-200/70 mt-4">{image.subtitle}</div>
-            <div class="text-left text-lg ">{image.place}</div>
-          </div>
+              class="flex w-full h-auto rounded-lg" />
+            <div class="flex whitespace-break-spaces text-left text-xl text-primary-950/70 dark:text-primary-200/70 mt-4 w-full">{image.subtitle}</div>
+            <div class="group-hover:underline text-left text-lg ">{image.place}</div>
+          </a>
         ))}
       </div>
-    </a>
+      {images.length > 3 && (
+        <div
+          x-data="{ open: false }"
+          class="flex flex-col w-full items-center justify-center"
+        >
+          <div
+            x-show="open"
+            class="flex flex-col lg:grid lg:grid-cols-3 gap-10 mt-10">
+            {images.slice(3).map((image) => (
+              <a href={image.href ?? "#"} class="flex flex-col w-[80%] md:w-full">
+                <Image
+                  src={assetPath+image.src}
+                  alt={image.alt}
+                  width={366}
+                  height={463}
+                  class="flex w-full h-auto rounded-lg" />
+                <div class="flex whitespace-break-spaces text-left text-xl text-primary-950/70 dark:text-primary-200/70 mt-4 w-full">{image.subtitle}</div>
+                <div class="group-hover:underline text-left text-lg">{image.place}</div>
+              </a>
+            ))}
+          </div>
+          <button
+            @click="open = !open"
+            class="bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-5 py-3 text-lg font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            x-text="open ? 'Show Less' : 'Show More'"
+          />
+        </div>
+      )}
+    </div>
   </div>
 </Layout>
