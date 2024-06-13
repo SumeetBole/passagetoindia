@@ -10,5 +10,13 @@ export default defineConfig({
     viewTransitions: true,
     assets: true
   },
-  integrations: [tailwind(), compress(), alpinejs()]
+  integrations: [tailwind(), compress(), alpinejs()],
+  i18n: {
+    defaultLocale: "en",
+    locales: ["es", "en"],
+    routing: {
+      prefixDefaultLocale: false
+    },
+    fallbackLocale: "en"
+  }
 });
