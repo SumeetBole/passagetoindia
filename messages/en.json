@@ -1,3 +1,7 @@
 {
-    "$schema": "https://inlang.com/schema/inlang-message-format"
+    "$schema": "https://inlang.com/schema/inlang-message-format",
+    "oops": "Oops!",
+    "pageNotReady": "This page is not ready yet.",
+    "stillWorking": "We are still working on this page. Please come back later.",
+    "goBackHome": "Go back home"
 }

@@ -15,7 +15,7 @@ const { description, title } = Astro.props;
 ---
 
 <!DOCTYPE html>
-<html lang="en"
+<html lang={Astro.currentLocale}
       x-cloak
       x-data="{darkMode: localStorage.getItem('darkMode') || localStorage.setItem('darkMode', 'system')}"
       x-init="$watch('darkMode', val => localStorage.setItem('darkMode', val))"

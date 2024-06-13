@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import * as m from "../paraglide/messages.js"
 ---
 
 <Layout
@@ -11,18 +12,18 @@ import Layout from '../layouts/Layout.astro';
       <div class="flex flex-col items-start gap-8 sm:gap-10">
         <div class="flex flex-col gap-4 sm:gap-6">
           <h1 class="text-4xl font-medium tracking-tight sm:text-5xl lg:text-6xl">
-            <div>Oops!</div>
-            <div>Page is yet not ready</div>
+            <div>{m.oops()}</div>
+            <div>{m.pageNotReady()}</div>
           </h1>
           <p class="text-primary-950/70 dark:text-primary-200/70 text-lg sm:text-xl">
-            We are still working on this one!
+            {m.stillWorking()}  
           </p>
         </div>
         <a
           href="/"
           class="bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-5 py-3 text-base font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
         >
-          Go back home
+          {m.goBackHome()}
         </a>
       </div>
     </div>
