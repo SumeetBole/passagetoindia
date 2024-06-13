@@ -44,23 +44,25 @@ const {
   title=`Experiences | ${header}`
   description={header}
 >
-  <div class="flex relative w-full py-0 sm:py-4 text-center">
+  <div class="flex relative w-full py-0 text-center">
     <div class="flex mx-auto w-full text-center">
       <Image
         src={assetPath+heroImage.src}
         alt={heroImage.alt}
         width={2373}
         height={982}
-        class="w-full h-auto object-cover brightness-[60%]"
+        class="w-full h-auto object-cover brightness-[67%]"
       />
       <div class="absolute w-full text-white text-center top-[85%] left-1/2 transform -translate-x-1/2 -translate-y-1/2 ">
-        <h2 class="text-xl md:text-3xl lg:text-4xl font-heading font-bold mx-auto">{heroTitle}</h2>
-        <p class="text-lg md:text-xl lg:text-2xl">{heroSubtitle}</p>
+        <h2 class="text-2xl md:text-4xl lg:text-5xl font-heading mx-auto">{heroTitle}</h2>
+        <p class="text-base md:text-md lg:text-xl">{heroSubtitle}</p>
       </div>
     </div>
   </div>
 
-  <div class="flex w-full mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
+  <!--Breadcrumbs-->
+
+  <div class="flex w-full mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8 mt-4">
     <nav class="flex" aria-label="Breadcrumb">
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
@@ -80,7 +82,7 @@ const {
     </nav>
   </div>
 
-  <div class="py-8 sm:py-10">
+  <div class="py-6 sm:py-8">
     <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
       <div class="flex flex-col gap-4 sm:gap-6">
         <h1 class="text-3xl font-medium tracking-tight sm:text-4xl lg:text-4xl">{title}</h1>
@@ -88,17 +90,17 @@ const {
           {description}
         </p>
         <h1 class="text-3xl text-left font-medium tracking-tight sm:text-5xl lg:text-4xl mt-14">Highlights of the tour</h1>
-        <p class=" text-left text-primary-950/70 dark:text-primary-200/70 text-lg  sm:text-xl">
+        <p class="text-left text-primary-950/70 dark:text-primary-200/70 text-lg sm:text-xl">
           {highlightsDescription}
         </p>
       </div>
     </div>
 
     <!--Image of blogs-->
-    <div class="flex w-screen flex-col mt-10 mx-auto px-4 sm:px-6 lg:max-w-7xl lg:px-8">
-      <div class="flex flex-col lg:grid lg:grid-cols-3 gap-10 justify-center items-center lg:items-start">
+    <div class="flex w-full mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8 mt-14">
+      <div class="flex flex-col md:grid md:grid-cols-3 gap-10 justify-center items-center md:items-start">
         {images.slice(0,3).map((image) => (
-          <a href={image.href ?? "#"} class="flex flex-col w-[80%] lg:w-full">
+          <a href={image.href ?? "#"} class="flex flex-col w-[80%] md:w-full">
             <Image
               src={assetPath+image.src}
               alt={image.alt}
@@ -106,7 +108,7 @@ const {
               height={463}
               class="flex w-full h-auto rounded-lg" />
             <div class="flex whitespace-break-spaces text-left text-xl text-primary-950/70 dark:text-primary-200/70 mt-4 w-full">{image.subtitle}</div>
-            <div class="group-hover:underline text-left text-lg ">{image.place}</div>
+            <div class="group-hover:underline text-left text-lg">{image.place}</div>
           </a>
         ))}
       </div>
@@ -117,7 +119,7 @@ const {
         >
           <div
             x-show="open"
-            class="flex flex-col lg:grid lg:grid-cols-3 gap-10 mt-10">
+            class="flex flex-col md:grid md:grid-cols-3 gap-10 justify-center items-center md:items-start">
             {images.slice(3).map((image) => (
               <a href={image.href ?? "#"} class="flex flex-col w-[80%] md:w-full">
                 <Image
