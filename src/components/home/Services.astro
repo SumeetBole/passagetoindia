@@ -1,22 +1,24 @@
 ---
+import * as m from "../../paraglide/messages.js"
+
 const services = [
   {
     step: '01',
-    name: 'Trust',
+    name: m.trust(),
     description:
-      'We strive to provide the best experience to our patrons, making them feel at home. We ensure that our guests are always satisfied with our services. We strive to provide the best experience to our patrons, making them feel at home.',
+      m.home_services_trust_desc(),
   },
   {
     step: '02',
-    name: 'Loyalty',
+    name: m.loyalty(),
     description:
-      'You can rely on us to be there for you whenever you need us. We are committed to providing you with the best service possible. We are committed to providing you with the best service possible. We are committed to providing you with the best service possible',
+      m.home_services_loyalty_desc(),
   },
   {
     step: '03',
-    name: 'Excellence',
+    name: m.excellence(),
     description:
-      'We are dedicated to ensuring that you have the most excellent experiences of your life.',
+      m.home_services_excellence_desc(),
   },
 ];
 ---
@@ -24,7 +26,7 @@ const services = [
 <section class="py-16 sm:py-20">
   <div class="mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
     <div class="flex flex-col gap-12 sm:gap-16">
-      <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">Services</h2>
+      <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">{m.services()}</h2>
       <div class="grid gap-8 lg:grid-cols-3">
         {
           services.map((service) => (

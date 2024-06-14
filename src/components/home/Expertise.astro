@@ -1,40 +1,42 @@
 ---
+import * as m from "../../paraglide/messages.js"
+
 const features = [
   {
     id: 'expertise-1',
-    name: 'Royal Heritage Tours',
+    name: m.home_expertise_1(),
     description:
-      'Experience the grandeur and history of India’s majestic palaces and forts with personalized tours guided by the descendants of royal families themselves, offering insights that only insiders can provide.',
+      m.home_expertise_1_desc(),
   },
   {
     id: 'expertise-2',
-    name: 'Luxury Accommodations',
+    name: m.home_expertise_2(),
     description:
-      'Stay in actual palaces and heritage hotels that have been in royal families for generations, offering an authentic taste of royal living with modern luxury and comfort.',
+      m.home_expertise_2_desc(),
   },
   {
     id: 'expertise-3',
-    name: 'Exclusive Cultural Experiences',
+    name: m.home_expertise_3(),
     description:
-      'Partake in exclusive cultural experiences curated by royalty, from private viewings of royal collections to attending royal ceremonies and traditional events not accessible to the general public.',
+      m.home_expertise_3_desc(),
   },
   {
     id: 'expertise-4',
-    name: 'Gastronomic Delights',
+    name: m.home_expertise_4(),
     description:
-      'Dine like a king on culinary journeys designed by royal descendants, featuring regal recipes passed down through generations and prepared by expert chefs in royal kitchens.',
+      m.home_expertise_4_desc(),
   },
   {
     id: 'expertise-5',
-    name: 'Personalized Itineraries',
+    name: m.home_expertise_5(),
     description:
-      'Craft your journey with the help of our royal heritage experts who tailor each itinerary to ensure a royal experience perfectly suited to your tastes and interests.',
+      m.home_expertise_5_desc(),
   },
   {
     id: 'expertise-6',
-    name: 'All-Inclusive Travel Planning',
+    name: m.home_expertise_6(),
     description:
-      'From arrival to departure, every detail of your trip is meticulously planned and managed by our team, ensuring a seamless and stress-free royal experience.',
+      m.home_expertise_6_desc(),
   },
 ];
 
@@ -43,7 +45,7 @@ const features = [
 <section class="py-16 sm:py-20">
   <div class="mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
     <div class="grid gap-12 lg:grid-cols-3 lg:gap-8">
-      <h2 class="text-3xl font-medium tracking-tight sm:text-4xl ">Expertise</h2>
+      <h2 class="text-3xl font-medium tracking-tight sm:text-4xl ">{m.expertise()}</h2>
       <div class="lg:col-span-2">
         <dl
           class="-mt-3"

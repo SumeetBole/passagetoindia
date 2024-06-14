@@ -1,3 +1,7 @@
+---
+import * as m from "../../paraglide/messages.js"
+---
+
 <section class="py-16 sm:py-20">
   <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
     <div
@@ -5,17 +9,17 @@
     >
       <div class="flex flex-col gap-4 sm:gap-6">
         <h2 class="mx-auto max-w-lg text-3xl font-medium tracking-tight sm:text-4xl">
-          Let us take you on a journey you won't forget
+          {m.home_cta_header()}
         </h2>
         <p class="text-primary-950/70 dark:text-primary-200/70 mx-auto max-w-2xl text-lg">
-          The most exclusive and fantastic experiences you could imagine. 
+          {m.home_cta_desc()} 
         </p>
       </div>
       <a
         href="/contact"
         class="bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-5 py-3 text-lg font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
       >
-        Contact us
+        {m.contact_us()}
       </a>
     </div>
   </div>
