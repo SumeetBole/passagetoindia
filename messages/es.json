@@ -3,5 +3,19 @@
     "oops": "¡Ups!",
     "pageNotReady": "¡Esta página aún no está lista!",
     "stillWorking": "¡Estamos trabajando en ello! Por favor, vuelve más tarde.",
-    "goBackHome": "Volver a la página de inicio"
+    "goBackHome": "Volver a la página de inicio",
+    "privacyLastUpdated": "Última actualización: 31 de julio de 2023",
+    "privacyDescription": "En \"Love Your Soul\", estamos comprometidos a salvaguardar su privacidad. Esta Política de Privacidad\ndescribe cómo recopilamos, utilizamos y protegemos su información personal cuando utiliza nuestro\nsitio web. Tómese un momento para leer este documento y comprender nuestra\nprácticas.",
+    "privacy_1": "1. Información que recopilamos",
+    "privacy_1_desc": " Podemos recopilar los siguientes tipos de información personal cuando interactúa con nuestro\nsitio web, aplicación o servicio:",
+    "privacy_1_list_1": "Información que usted proporciona: cuando se registra, crea una cuenta o utiliza ciertas funciones, nosotros\npuede solicitarle su nombre, dirección de correo electrónico, datos de contacto y otra información relevante.",
+    "privacy_1_list_2": "Datos de uso: podemos recopilar datos sobre cómo utiliza nuestro sitio web, aplicación, servicio, incluidos, entre otros,\nno limitado a su dirección IP, tipo de navegador, información del dispositivo, páginas visitadas y\ninteracciones con el contenido.",
+    "privacy_1_list_3": "Cookies y tecnologías similares: utilizamos cookies y tecnologías similares para mejorar su\nexperimentar, comprender los patrones de uso y mejorar nuestro sitio web, aplicaciones y servicios.",
+    "privacy_2": "2. Cómo utilizamos su información",
+    "privacy_2_desc": "Podemos utilizar su información personal para los siguientes propósitos:",
+    "privacy_2_list_1": "Para proporcionar y mejorar nuestro sitio web, aplicación y servicios: Su información nos ayuda a ofrecer una\nexperiencia personalizada y fácil de usar.",
+    "privacy_2_list_2": "Comunicación: Podemos utilizar su dirección de correo electrónico o datos de contacto para enviarle información importante.\nactualizaciones, boletines informativos y contenido promocional. Puede optar por no recibir estas comunicaciones en\nen cualquier momento.",
+    "privacy_2_list_3": "Análisis: utilizamos datos agregados y anonimizados para analizar el comportamiento del usuario y mejorar nuestra\nsitio web, aplicación y servicios.",
+    "privacy_cta_desc": "Si tiene alguna pregunta o inquietud sobre nuestra Política de Privacidad, contáctenos en\nambikadevi.sisodia@gmail.com o ssbadnor@gmail.com.",
+    "privacy_cta": "Contáctenos"
 }

@@ -3,5 +3,19 @@
     "oops": "Oops!",
     "pageNotReady": "This page is not ready yet.",
     "stillWorking": "We are still working on this page. Please come back later.",
-    "goBackHome": "Go back home"
+    "goBackHome": "Go back home",
+    "privacyLastUpdated": "Last update: July 31, 2023",
+    "privacyDescription": "At \"Love Your Soul\", we are committed to safeguarding your privacy. This Privacy Policy outlines how we collect, use, and protect your personal information when you use our website. Please take a moment to read through this document to understand our practices.",
+    "privacy_1": "1. Information We Collect",
+    "privacy_1_desc": " We may collect the following types of personal information when you interact with our\n        website, app, or service:",
+    "privacy_1_list_1": "Information you provide: When you sign up, create an account, or use certain features, we\n          may ask for your name, email address, contact details, and other relevant information.",
+    "privacy_1_list_2": "Usage data: We may collect data about how you use our website, app, services, including but\n          not limited to your IP address, browser type, device information, pages visited, and\n          interactions with the content.",
+    "privacy_1_list_3": "Cookies and similar technologies: We use cookies and similar technologies to enhance your\n          experience, understand usage patterns, and improve our website, app and services.",
+    "privacy_2": "2. How We Use Your Information",
+    "privacy_2_desc": "We may use your personal information for the following purposes:",
+    "privacy_2_list_1": "To provide and improve our website, app and services: Your information helps us offer a\n          personalized and user-friendly experience.",
+    "privacy_2_list_2": "Communication: We may use your email address or contact details to send you important\n          updates, newsletters, and promotional content. You can opt-out of these communications at\n          any time.",
+    "privacy_2_list_3": "Analytics: We use aggregated and anonymized data to analyze user behavior and improve our\n          website, app and services.",
+    "privacy_cta_desc": "If you have any questions or concerns about our Privacy Policy, please contact us at\n        ambikadevi.sisodia@gmail.com or ssbadnor@gmail.com.",
+    "privacy_cta": "Contact Us"
 }
