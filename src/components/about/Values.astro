@@ -1,31 +1,33 @@
 ---
+import * as m from "../../paraglide/messages.js"
+
 const values = [
   [
     {
       ref: '01',
-      name: 'Excellence',
+      name: m.about_values_excellence(),
       description:
-        'We strive to provide the best experience to our patrons, making them feel at home. We ensure that our guests are always satisfied with our services. We strive to provide the best experience to our patrons, making them feel at home.',
+        m.about_values_excellence_desc(),
     },
     {
       ref: '02',
-      name: 'Trust',
+      name: m.about_values_trust(),
       description:
-        'There is no mountain we will not scale to ensure that our patrons trust us. We believe in the age-old Indian tradition of treating our guests with utmost respect and care. We strive to provide the best experience to our patrons, making them feel at home.',
+        m.about_values_trust_desc(),
     },
   ],
   [
     {
       ref: '03',
-      name: 'Loyalty to our Patrons',
+      name: m.about_values_loyality(),
       description:
-        'We ensure that our guests are always satisfied with our services. We strive to provide the best experience to our patrons, making them feel at home. We ensure that our guests are always satisfied with our services. We strive to provide the best experience to our patrons, making them feel at home.',
+        m.about_values_loyality_desc(),
     },
     {
       ref: '04',
-      name: 'Tradition',
+      name: m.about_values_tradition(),
       description:
-        'Atithi Devo Bhava- The guest is equivalent to God. We believe in the age-old Indian tradition of treating our guests with utmost respect and care. We strive to provide the best experience to our patrons, making them feel at home.',
+        m.about_values_tradition_desc
     },
   ],
 ];
@@ -34,14 +36,14 @@ const values = [
 <section class="py-16 sm:py-20">
   <div class="mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
     <div class="flex flex-col gap-8 lg:gap-12">
-      <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">Our Values</h2>
+      <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">{m.about_values_heading()}</h2>
       <div class="grid gap-8 lg:grid-cols-2">
         {
           values.map((column, index) => (
             <div class:list={['space-y-8', index === 1 && 'lg:mt-16']}>
               {column.map((value) => (
                 <div class="bg-primary-500/10 dark:bg-primary-400/10 flex flex-col gap-12 rounded-3xl px-6 py-8">
-                  <p class="text-sm">{value.ref}</p>
+                  <p class="font-secondary text-lg">{value.ref}</p>
                   <div class="flex flex-col gap-4">
                     <h3 class="text-xl font-medium">{value.name}</h3>
                     <p class="text-primary-950/70 dark:text-primary-200/70 text-base sm:text-lg">

@@ -1,5 +1,6 @@
 ---
 import { Image } from "astro:assets"
+import * as m from "../../paraglide/messages.js"
 ---
 
 <section class="py-16 sm:py-20">
@@ -15,20 +16,16 @@ import { Image } from "astro:assets"
       <div class="flex flex-col gap-10">
         <!-- Mission description -->
         <div class="space-y-8 sm:space-y-12">
-          <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">Our Company</h2>
+          <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">{m.about_mission_heading()}</h2>
           <div class="space-y-6">
             <p class="text-primary-950/70 dark:text-primary-200/70 text-base sm:text-lg">
-              Founded by Sanjay and Ambika, this dream project emerged from a desire to experience an India slowly receding into the backdrop of modernity. 
-              We ride camels across sand dunes, follow tiger tracks, and observe the vibrant changes in the marketplace. 
-              We travel in luxury, enjoying leisurely hours in palaces and forts that will inspire your mind. 
-              Embark on Journeys of wellness and transformation that will rejuvenate your body and indulge in life changing experiences for your soul. 
-              We will guide you towards the best options for you and suggest some possibilities you might not have considered.
+       {m.about_mission_desc1()}
             </p>
             <p class="text-primary-950/70 dark:text-primary-200/70 text-base sm:text-lg">
-              By having a profound understanding of your travel aspirations, we forge lasting relationships. Our expertise, combined with extensive local knowledge and global connections, guarantees an unparalleled travel experience.
+            {m.about_mission_desc2()}
             </p>
             <p class="text-primary-950/70 dark:text-primary-200/70 text-base sm:text-lg">
-              With most of our team having been born in or lived extensively in India, we possess unmatched regional knowledge. If you're looking for unique, life-enriching experiences in India's most breathtaking destinations, reach out to our travel specialists. We can't wait to share our passion and expertise with you.
+             {m.about_mission_desc3()}
             </p>
           </div>
         </div>
