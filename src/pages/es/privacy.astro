@@ -5,7 +5,7 @@ import * as m from "../../paraglide/messages.js"
 
 <Layout
   description="Our privacy policy will help you understand what information is collected and how it is used."
-  title="Privacy policy"
+  title="Privacy policy · Stone"
 >
   <div class="mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20 lg:px-8 font-secondary">
     <div class="sm:pb:20 flex flex-col gap-4 pb-16 text-center">
@@ -31,27 +31,22 @@ import * as m from "../../paraglide/messages.js"
           {m.privacy_1_list_3()}
         </li>
       </ul>
-      <h2 class="mb-6 mt-12 text-xl font-medium sm:text-2xl">2. How We Use Your Information</h2>
-      <p class="mb-4">We may use your personal information for the following purposes:</p>
+      <h2 class="mb-6 mt-12 text-xl font-medium sm:text-2xl">{m.privacy_2()}</h2>
+      <p class="mb-4">{m.privacy_2_desc()}</p>
       <ul class="list-inside list-disc space-y-4">
         <li>
-          To provide and improve our website, app and services: Your information helps us offer a
-          personalized and user-friendly experience.
+          {m.privacy_2_list_1()}
         </li>
         <li>
-          Communication: We may use your email address or contact details to send you important
-          updates, newsletters, and promotional content. You can opt-out of these communications at
-          any time.
+          {m.privacy_2_list_2()}
         </li>
         <li>
-          Analytics: We use aggregated and anonymized data to analyze user behavior and improve our
-          website, app and services.
+          {m.privacy_2_list_3()}
         </li>
       </ul>
-      <h2 class="mb-6 mt-12 text-xl font-medium sm:text-2xl">Contact Us</h2>
+      <h2 class="mb-6 mt-12 text-xl font-medium sm:text-2xl">{m.privacy_cta()}</h2>
       <p class="mb-4">
-        If you have any questions or concerns about our Privacy Policy, please contact us at
-        [contact email/phone number/address].
+        {m.privacy_cta_desc()}
       </p>
     </div>
   </div>
