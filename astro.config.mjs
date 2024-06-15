@@ -19,7 +19,7 @@ export default defineConfig({
     defaultLocale: "en",
     locales: ["es", "de", "en"],
     routing: {
-      prefixDefaultLocale: false
+      prefixDefaultLocale: false,
     },
     fallbackLocale: "en"
   }
