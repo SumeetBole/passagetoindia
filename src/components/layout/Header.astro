@@ -208,7 +208,9 @@ const links = [
       <button
         @click="openLangSelector = !openLangSelector"
         class="hidden md:inline-flex text-primary-950 dark:text-primary-200 hover:bg-primary-500/10 dark:hover:bg-primary-400/10 ring-primary-950  h-14 w-14 items-center justify-center rounded-full transition focus:outline-none focus-visible:ring-2"
-        x-data="{ openLangSelector: false, languages: ['English', 'German', 'Spanish'], langCode: ['EN', 'DE', 'ES'] }"
+        x-data="{ openLangSelector: false, languages: ['English', 'German', 'Spanish'], langCode: ['EN', 'DE', 'ES'], langPref: 'EN' }"
+        x-init="langPref = localStorage.getItem('langPref') || 'EN'; localStorage.setItem('langPref', langPref);"
+
       >
         <span class="sr-only">{m.select_language()}</span>
         <p
@@ -226,7 +228,7 @@ const links = [
             <a
               :href="langCode.at(index) === 'EN' ? '/' : '/' + langCode.at(index).toLowerCase()"
               class="flex flex-row font-secondary text-primary-950 dark:text-primary-200 group text-lg font-medium hover:underline transition focus-visible:outline-none pb-2"
-              @click="langPref = langCode.at(index); openLangSelector = false;"
+              @click="langPref = langCode.at(index); openLangSelector = false; localStorage.setItem('langPref', langCode.at(index));"
               x-text="lang + ' ( ' + langCode.at(index) + ' )'"
             />
           </template>
