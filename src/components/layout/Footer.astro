@@ -1,4 +1,8 @@
 ---
+import * as m from "../../paraglide/messages.js";
+import { languageTag } from "../../paraglide/runtime";
+
+const lang = languageTag() !== 'en' ? languageTag() : '';
 const bottomLinks = [
   // {
   //   header: 'Social',
@@ -26,55 +30,55 @@ const bottomLinks = [
   //   ],
   // },
   {
-    header: 'Company',
+    header: m.company(),
     links: [
       {
-        name: 'Home',
+        name: m.home(),
         href: '/',
         isExternal: false,
       },
       {
-        name: 'About',
+        name: m.about(),
         href: '/about',
         isExternal: false,
       },
       {
-        name: 'Experience',
+        name: m.experiences(),
         href: '/experiences',
         isExternal: false,
       },
       {
-        name: 'Destination',
+        name: m.destinations(),
         href: '/destinations',
         isExternal: false,
       },
       {
-        name: 'Travel Information',
+        name: m.travel_info(),
         href: '/travel-info',
         isExternal: false,
       },
       {
-        name: 'Contact',
+        name: m.contact(),
         href: '/contact',
         isExternal: false,
       },
     ],
   },
   {
-    header: 'Legal',
+    header: m.legal(),
     links: [
       {
-        name: 'Privacy',
+        name: m.privacy(),
         href: '/privacy',
         isExternal: false,
       },
       {
-        name: '404',
+        name: 404,
         href: '/404',
         isExternal: false,
       },
       {
-        name: 'Styleguide',
+        name: m.styleguide(),
         href: '/styleguide',
         isExternal: false,
       },
@@ -99,7 +103,7 @@ const bottomLinks = [
           alt="Stone"
         />
         <p class="text-primary-950/70 dark:text-primary-200/70 text-base">
-          Passages to India is a travel agency that offers a wide range of travel services.
+          {m.footer_desc()}
         </p>
         <p class="text-primary-950/70 dark:text-primary-200/70 text-sm">© 2023 Stone</p>
       </div>
