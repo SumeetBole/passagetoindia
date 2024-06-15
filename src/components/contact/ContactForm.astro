@@ -1,16 +1,19 @@
+---
+import * as m from "../../paraglide/messages.js"
+---
 <section class="py-16 sm:py-20">
   <div class="mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
     <div class="grid gap-12 lg:grid-cols-2 lg:gap-8">
       <div class="flex flex-col gap-4 sm:gap-6">
-        <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">Let's take you places</h2>
+        <h2 class="text-3xl font-medium tracking-tight sm:text-4xl">{m.cta_form_title()}</h2>
         <p class="text-primary-950/70 dark:text-primary-200/70 max-w-lg text-lg sm:text-xl">
-          We'd love to learn more about you and how we can serve you better.
+          {m.cta_form_desc()}
         </p>
       </div>
       <form action="#" method="POST" class="mt-3 flex flex-col gap-y-6">
         <!-- Full name input -->
         <div>
-          <label for="full-name" class="sr-only">Full name</label>
+          <label for="full-name" class="sr-only">{m.full_name()}</label>
           <input
             type="text"
             name="full-name"
@@ -23,7 +26,7 @@
 
         <!-- Email input -->
         <div>
-          <label for="email" class="sr-only">Email</label>
+          <label for="email" class="sr-only">{m.email()}</label>
           <input
             type="email"
             name="email"
@@ -36,7 +39,7 @@
 
         <!-- Message textarea -->
         <div>
-          <label for="message" class="sr-only">Message</label>
+          <label for="message" class="sr-only">{m.message()}</label>
           <textarea
             name="message"
             id="message"
@@ -50,7 +53,7 @@
             class="bg-primary-600 dark:bg-primary-400 hover:bg-primary-700 dark:hover:bg-primary-300 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-5 py-3 text-base font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
             type="submit"
           >
-            Submit
+            {m.submit()}
           </button>
         </div>
       </form>
