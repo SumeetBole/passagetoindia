@@ -1,28 +1,29 @@
 ---
 import ExperiencesLayout from '../../layouts/ExperiencesLayout.astro';
+import * as m from '../../paraglide/messages.js'
 
 const slug = 'cultural-journey';
-const header= 'Cultural Journey';
+const header= m.cultural_journey();
 const assetPath = `/assets/experiences/${slug}`;
 
 const images = [
   {
     src: `/kathakali.webp`,
-    alt: 'Kathakali Dance',
-    subtitle: 'Witness the vibrant and expressive Kathakali dance.',
-    place:'Kathakali Dance, Kerala'
+    alt: m.kathakali_dance(),
+    subtitle: m.kathakali_dance_desc(),
+    place:m.kathakali_dance_place()
   },
   {
     src: `/city-palace.webp`,
-    alt: 'City Palace',
-    subtitle: 'City Palace in Jaipur, a symbol of the royal heritage of Rajasthan.',
-    place: 'City Palace, Jaipur'
+    alt: m.city_palace(),
+    subtitle: m.city_palace_desc(),
+    place: m.city_palace_place()
   },
   {
     src: `/dussera-procession.webp`,
-    alt: 'Dussera Procession',
-    subtitle: ' Dussera Procession, a grand celebration of the victory of good over evil.',
-    place:'Dussera Procession, Mysore'
+    alt: m.dussera_procession(),
+    subtitle: m.dussera_procession_desc(),
+    place:m.dussera_procession_place()
   },
 ];
 
@@ -30,7 +31,7 @@ const heroImage = {
   src: `/main.webp`,
   alt: 'Lorem ipsum',
 }
-const heroTitle = "Cultural Journey"
+const heroTitle = m.cultural_journey()
 const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
 
 const title = "Lorem ipsum dolor sit amet"

@@ -1,0 +1,53 @@
+---
+import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
+import * as m from "../../../paraglide/messages.js"
+
+const slug = 'quite-quests';
+const header= m.quite_quests();
+const assetPath = `/assets/experiences/${slug}`;
+
+const images = [
+  {
+    src: `/spa-therapy.webp`,
+    alt: m.spa_therapy(),
+    subtitle: "lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    place: m.spa_therapy_place()
+  },
+  {
+    src: `/camel.webp`,
+    alt: m.camel_safari(),
+    subtitle: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    place: m.camel_safari_place()
+  },
+  {
+    src: `/riding-the-backwaters.webp`,
+    alt: m.riding_the_backwaters(),
+    subtitle: m.riding_the_backwaters_desc(),
+    place: m.riding_the_backwater_place()
+  },
+];
+
+const heroImage = {
+  src: `/main.webp`,
+  alt: 'Quiet Quests',
+}
+const heroTitle = m.quite_quests;
+const heroSubtitle = m.quite_quests_hero_sub()
+
+const title = m.quite_quests_title()
+const description = m.quite_quests_desc()
+const highlightsDescription = m.quite_quests_highlishts_desc()
+---
+
+<ExperiencesLayout
+  slug = {slug}
+  header = {header}
+  assetPath = {assetPath}
+  heroImage = {heroImage}
+  heroTitle = {heroTitle}
+  heroSubtitle = {heroSubtitle}
+  title = {title}
+  description = {description}
+  highlightsDescription = {highlightsDescription}
+  images = {images}
+/>

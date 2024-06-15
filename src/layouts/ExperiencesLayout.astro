@@ -2,6 +2,10 @@
 
 import { Image } from "astro:assets"
 import Layout from './Layout.astro';
+import * as m from "../paraglide/messages";
+import { languageTag } from "../paraglide/runtime";
+
+const lang = languageTag() !== "en" ? `/${languageTag()}` : "";
 
 interface Props {
   slug: string
@@ -67,7 +71,7 @@ const {
       <ol class="inline-flex items-center space-x-1 md:space-x-2 rtl:space-x-reverse">
         <li class="inline-flex items-center">
           <a href="/experiences" class="inline-flex items-center text-lg font-medium text-gray-700 hover:text-[#476735] dark:text-gray-400 dark:hover:text-[#C5DCA9] hover:underline">
-            Experiences
+            {m.experiences()}
           </a>
         </li>
         <li>
@@ -89,7 +93,7 @@ const {
         <p class=" text-justify text-primary-950/70 dark:text-primary-200/70 text-lg  sm:text-xl">
           {description}
         </p>
-        <h1 class="text-3xl text-left font-medium tracking-tight sm:text-5xl lg:text-4xl mt-14">Highlights of the {header}</h1>
+        <h1 class="text-3xl text-left font-medium tracking-tight sm:text-5xl lg:text-4xl mt-14">{m.highlight_of_the()} {header}</h1>
         <p class="text-left text-primary-950/70 dark:text-primary-200/70 text-lg sm:text-xl">
           {highlightsDescription}
         </p>
@@ -100,7 +104,7 @@ const {
     <div class="flex w-full mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8 mt-14">
       <div class="flex flex-col md:grid md:grid-cols-3 gap-10 justify-center items-center md:items-start">
         {images.slice(0,3).map((image) => (
-          <a href={image.href ?? "#"} class="flex flex-col w-[80%] md:w-full">
+          <a href={image.href ? lang + image.href : "#"} class="flex flex-col w-[80%] md:w-full">
             <Image
               src={assetPath+image.src}
               alt={image.alt}

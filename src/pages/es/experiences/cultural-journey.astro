@@ -1,0 +1,53 @@
+---
+import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
+import * as m from '../../../paraglide/messages.js'
+
+const slug = 'cultural-journey';
+const header= m.cultural_journey();
+const assetPath = `/assets/experiences/${slug}`;
+
+const images = [
+  {
+    src: `/kathakali.webp`,
+    alt: m.kathakali_dance(),
+    subtitle: m.kathakali_dance_desc(),
+    place:m.kathakali_dance_place()
+  },
+  {
+    src: `/city-palace.webp`,
+    alt: m.city_palace(),
+    subtitle: m.city_palace_desc(),
+    place: m.city_palace_place()
+  },
+  {
+    src: `/dussera-procession.webp`,
+    alt: m.dussera_procession(),
+    subtitle: m.dussera_procession_desc(),
+    place:m.dussera_procession_place()
+  },
+];
+
+const heroImage = {
+  src: `/main.webp`,
+  alt: 'Lorem ipsum',
+}
+const heroTitle = m.cultural_journey()
+const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+
+const title = "Lorem ipsum dolor sit amet"
+const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+const highlightsDescription = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor."
+---
+
+<ExperiencesLayout
+  slug = {slug}
+  header = {header}
+  assetPath = {assetPath}
+  heroImage = {heroImage}
+  heroTitle = {heroTitle}
+  heroSubtitle = {heroSubtitle}
+  title = {title}
+  description = {description}
+  highlightsDescription = {highlightsDescription}
+  images = {images}
+/>

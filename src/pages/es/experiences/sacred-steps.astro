@@ -1,0 +1,53 @@
+---
+import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
+import * as m from "../../../paraglide/messages.js"
+
+const slug = 'sacred-steps';
+const header= m.sacred_steps();
+const assetPath = `/assets/experiences/${slug}`;
+
+const images = [
+  {
+    src: `/jain-temple.webp`,
+    alt: m.jaintemple(),
+    subtitle: m.jaintemple_desc(),
+    place: m.jaintemple_place()
+  },
+  {
+    src: `/golden-temple.webp`,
+    alt:  m.golden_temple() ,
+    subtitle:  m.golden_temple_desc(),
+    place:  m.golden_temple_place()
+  },
+  {
+    src: `/ganges-ghats.webp`,
+    alt: m.ganges_ghats(),
+    subtitle: m.ganges_ghats_desc(),
+    place: m.ganges_ghats_varanasi()
+  },
+];
+
+const heroImage = {
+  src: `/main.webp`,
+  alt: "Lorem ipsum",
+}
+const heroTitle = m.sacred_steps();
+const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+
+const title = "Lorem ipsum dolor sit amet"
+const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+const highlightsDescription = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor."
+---
+
+<ExperiencesLayout
+  slug = {slug}
+  header = {header}
+  assetPath = {assetPath}
+  heroImage = {heroImage}
+  heroTitle = {heroTitle}
+  heroSubtitle = {heroSubtitle}
+  title = {title}
+  description = {description}
+  highlightsDescription = {highlightsDescription}
+  images = {images}
+/>

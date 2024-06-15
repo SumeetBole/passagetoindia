@@ -1,28 +1,29 @@
 ---
 import ExperiencesLayout from '../../layouts/ExperiencesLayout.astro';
+import * as m from "../../paraglide/messages.js";
 
 const slug = 'history-and-architecture';
-const header= 'History and Architecture';
+const header= m.history_and_architecture();
 const assetPath = `/assets/experiences/${slug}`;
 
 const images = [
   {
     src: `/stone-chariot.webp`,
-    alt: 'Stone Chariot',
-    subtitle: 'Step into the ancient ruins of Hampi and witness the grandeur of the Vijayanagara Empire.',
-    place:'Stone Chariot, Hampi'
+    alt: m.stone_chariot(),
+    subtitle: m.stone_chariot_desc(),
+    place: m.stone_chariot_place()
   },
   {
     src: `/taj-mahal.webp`,
-    alt: 'Taj Mahal',
-    subtitle: 'Witness the iconic symbol of love and its mesmerizing beauty.',
-    place: 'Taj Mahal, Agra'
+    alt: m.taj_mahal(),
+    subtitle: m.taj_mahal_desc(),
+    place: m.taj_mahal_place()
   },
   {
     src: `/amber-fort.webp`,
-    alt: 'Amber Fort',
-    subtitle: 'Explore the grandeur of the Rajputana architecture at the Amber Fort.',
-    place:'Amber Fort, Jaipur'
+    alt: m.amber_fort(),
+    subtitle: m.amber_fort_desc(),
+    place: m.amber_fort_place()
   },
 ];
 
@@ -30,12 +31,12 @@ const heroImage = {
   src: `/main.webp`,
   alt: 'Taj Mahal',
 }
-const heroTitle = "History and Architecture"
-const heroSubtitle = "Taj Mahal, Agra"
+const heroTitle = m.history_and_architecture()
+const heroSubtitle = m.taj_mahal_place()
 
-const title = "Unearth the stories behind India’s architectural marvels"
-const description = "Embark on a journey through time as you walk in the footsteps of ancient Indians, delving into the fascinating realms of ancient kingdoms. Immerse yourself in the rich tapestry of history while indulging in the finest Indian hospitality. Step into a timeless realm where history breathes and architecture whispers stories of the past. Journey through India, where every corner holds a piece of ancient marvel and cultural heritage waiting to be discovered. Let India be your canvas for a journey of exploration and awe-inspiring discovery."
-const highlightsDescription = "From the majestic forts of Rajasthan to the iconic Taj Mahal, immerse yourself in a tapestry of history and architecture that spans centuries."
+const title = m.history_and_architecture_title()
+const description = m.history_and_architecture_desc()
+const highlightsDescription = m.history_and_architecture_highlights_desc()
 ---
 
 <ExperiencesLayout

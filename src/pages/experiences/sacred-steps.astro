@@ -1,36 +1,37 @@
 ---
 import ExperiencesLayout from '../../layouts/ExperiencesLayout.astro';
+import * as m from "../../paraglide/messages.js";
 
 const slug = 'sacred-steps';
-const header= 'Sacred Steps';
+const header= m.sacred_steps();
 const assetPath = `/assets/experiences/${slug}`;
 
 const images = [
   {
     src: `/jain-temple.webp`,
-    alt: 'Jain Temple',
-    subtitle: 'Explore the Jain Temples of Ranakpu',
-    place:'Jain Temple, Ranakpur'
+    alt: m.jaintemple(),
+    subtitle: m.jaintemple_desc(),
+    place: m.jaintemple_place()
   },
   {
     src: `/golden-temple.webp`,
-    alt: 'Golden Temple',
-    subtitle: 'Pay Homage at Amritsar\'s Golden Temple',
-    place: 'Golden Temple, Amritsar'
+    alt:  m.golden_temple() ,
+    subtitle:  m.golden_temple_desc(),
+    place:  m.golden_temple_place()
   },
   {
     src: `/ganges-ghats.webp`,
-    alt: 'Ganges Ghats',
-    subtitle: 'Spiritual Journey at Varanasi\'s Ghats',
-    place:'Ganges Ghats, Varanasi'
+    alt: m.ganges_ghats(),
+    subtitle: m.ganges_ghats_desc(),
+    place: m.ganges_ghats_varanasi()
   },
 ];
 
 const heroImage = {
   src: `/main.webp`,
-  alt: 'Lorem ipsum',
+  alt: "Lorem ipsum",
 }
-const heroTitle = "Sacred Steps";
+const heroTitle = m.sacred_steps();
 const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
 
 const title = "Lorem ipsum dolor sit amet"

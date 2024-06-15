@@ -1,0 +1,53 @@
+---
+import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
+import * as m from "../../../paraglide/messages.js";
+
+const slug = 'history-and-architecture';
+const header= m.history_and_architecture();
+const assetPath = `/assets/experiences/${slug}`;
+
+const images = [
+  {
+    src: `/stone-chariot.webp`,
+    alt: m.stone_chariot(),
+    subtitle: m.stone_chariot_desc(),
+    place: m.stone_chariot_place()
+  },
+  {
+    src: `/taj-mahal.webp`,
+    alt: m.taj_mahal(),
+    subtitle: m.taj_mahal_desc(),
+    place: m.taj_mahal_place()
+  },
+  {
+    src: `/amber-fort.webp`,
+    alt: m.amber_fort(),
+    subtitle: m.amber_fort_desc(),
+    place: m.amber_fort_place()
+  },
+];
+
+const heroImage = {
+  src: `/main.webp`,
+  alt: 'Taj Mahal',
+}
+const heroTitle = m.history_and_architecture()
+const heroSubtitle = m.taj_mahal_place()
+
+const title = m.history_and_architecture_title()
+const description = m.history_and_architecture_desc()
+const highlightsDescription = m.history_and_architecture_highlights_desc()
+---
+
+<ExperiencesLayout
+  slug = {slug}
+  header = {header}
+  assetPath = {assetPath}
+  heroImage = {heroImage}
+  heroTitle = {heroTitle}
+  heroSubtitle = {heroSubtitle}
+  title = {title}
+  description = {description}
+  highlightsDescription = {highlightsDescription}
+  images = {images}
+/>

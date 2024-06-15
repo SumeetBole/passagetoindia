@@ -1,28 +1,29 @@
 ---
 import ExperiencesLayout from '../../layouts/ExperiencesLayout.astro';
+import * as m from "../../paraglide/messages"
 
 const slug = 'tranquil-trails';
-const header= 'Tranquil Trails';
+const header= m.tranquil_trails();
 const assetPath = `/assets/experiences/${slug}`;
 
 const images = [
   {
     src: `/tea-plantations.webp`,
-    alt: 'Tea Plantation',
-    subtitle: 'Stay at Munnar\'s Tea Plantations',
-    place:'Tea Plantation, Munnar'
+    alt: m.tea_plantations(),
+    subtitle: m.tea_plantations_desc(),
+    place: m.tea_plantations_place()
   },
   {
     src: `/vanilla-plantations.webp`,
-    alt: 'Vanilla Plantation',
-    subtitle: 'Experience Waynad\'s Vanilla Plantations',
-    place: 'Vanilla Plantation, Wayanad'
+    alt: m.vanilla_plantations(),
+    subtitle: m.vanilla_plantations_desc(),
+    place: m.vanilla_plantations_place()
   },
   {
     src: `/coffee-plantations.webp`,
-    alt: 'Coffee Plantation',
-    subtitle: 'Discover Chikkamagaluru\'s Coffee Plantations',
-    place: 'Coffee Plantations, Chikkamagaluru'
+    alt: m.coffee_plantations(),
+    subtitle: m.coffee_plantations_desc(),
+    place: m.coffee_plantations_place()
   },
 ];
 
@@ -31,12 +32,12 @@ const heroImage = {
   alt: 'Lorem ipsum',
 }
 
-const heroTitle = "Tranquil Trails"
+const heroTitle = m.tranquil_trails()
 const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
 
-const title = "Find peace in India’s natural beauty"
-const description = "Embark on a sensory voyage through India's lush tea and coffee plantations, and spice trails that weave through vibrant landscapes. Discover the secrets behind India's world-renowned teas from the misty hills of Munnar where every sip tells a story of tradition and craftsmanship. Delve into the aromatic world of Indian coffee, exploring plantations nestled in the Western Ghats and Karnataka's verdant hillsides. As you journey along the spice trails, inhale the intoxicating scents of cardamom, cinnamon, and cloves, tracing the rich history of India's spice trade. Join us for an immersive experience where every cup and every scent is a celebration of India's bountiful nature and cultural heritage."
-const highlightsDescription = "From the majestic forts of Rajasthan to the iconic Taj Mahal, immerse yourself in a tapestry of history and architecture that spans centuries."
+const title = m.tranquil_trails_title()
+const description = m.tranquil_trails_desc()
+const highlightsDescription = m.tranquil_trails_highlight_desc()
 ---
 
 <ExperiencesLayout

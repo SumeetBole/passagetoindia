@@ -1,28 +1,29 @@
 ---
 import ExperiencesLayout from '../../layouts/ExperiencesLayout.astro';
+import * as m from "../../paraglide/messages.js"
 
 const slug = 'wildlife-safaris';
-const header= 'Wildlife Safaris';
+const header= m.wildlife_safaris();
 const assetPath = `/assets/experiences/${slug}`;
 
 const images = [
   {
     src: `/elephant.webp`,
-    alt: 'Tusker',
-    subtitle: 'Exploring Kabini\'s Elephant Kingdom',
-    place: 'Tusker, Kabini'
+    alt: m.tuskers(),
+    subtitle: m.tuskers_desc(),
+    place: m.tuskers_place()
   },
   {
     src: `/tiger.webp`,
-    alt: 'Tiger spot',
-    subtitle: 'An Adventure Through Ranthambore\'s Wilderness',
-    place: 'Tiger spot, Ranthambore'
+    alt: m.tiger_spot(),
+    subtitle: m.tiger_spot_desc(),
+    place: m.tiger_spot_place()
   },
   {
     src: `/bird.webp`,
-    alt: 'Bird Watching',
-    subtitle: 'A Paradise for Avian Enthusiasts',
-    place: 'Bird Watching, Bharatpur'
+    alt: m.bird_watching(),
+    subtitle: m.bird_watching_desc(),
+    place: m.bird_watching_place()
   },
 ];
 
@@ -30,12 +31,12 @@ const heroImage = {
   src: `/main.webp`,
   alt: 'Lorem ipsum',
 }
-const heroTitle = "Wildlife Safaris";
+const heroTitle = m.wildlife_safaris()
 const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
 
-const title = "Embark on thrilling safaris and witness the incredible wildlife"
-const description = "Embark on an unforgettable adventure through the wild heart of India with our wildlife safaris, complemented by luxurious accommodations. Traverse lush forests, expansive grasslands, and winding rivers as you encounter majestic creatures in their natural habitats. From the Asian elephants in Kabini to the elusive leopard, India's national parks and reserves offer a chance to witness an incredible diversity of wildlife. After exhilarating safaris, retreat to our opulent lodges and camps, where indulgent comforts await, ensuring that every moment of your journey is filled with both adventure and relaxation."
-const highlightsDescription = "Experience the wild side of India."
+const title = m.wildlife_safaris_title()
+const description = m.wildlife_safaris_desc()
+const highlightsDescription = m.wildlife_safaris_highlishts_title()
 ---
 
 <ExperiencesLayout
