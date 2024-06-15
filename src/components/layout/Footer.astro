@@ -2,7 +2,8 @@
 import * as m from "../../paraglide/messages.js";
 import { languageTag } from "../../paraglide/runtime";
 
-const lang = languageTag() !== 'en' ? languageTag() : '';
+const lang = languageTag() !== 'en' ? '/'+languageTag() : '';
+
 const bottomLinks = [
   // {
   //   header: 'Social',
@@ -119,7 +120,7 @@ const bottomLinks = [
                 {group.links.map((link) => (
                   <li>
                     <a
-                      href={link.href}
+                      href={lang+link.href}
                       class="text-primary-950/70 dark:text-primary-200/70 focus-visible:outline-primary-950 dark:focus-visible:outline-primary-200 inline-flex items-center rounded-md text-lg hover:underline hover:text-[#476735] dark:hover:dark:text-[#C5DCA9] focus-visible:outline focus-visible:outline-2"
                       target={link.isExternal ? '_blank' : undefined}
                       rel={link.isExternal ? 'noopener' : undefined}
