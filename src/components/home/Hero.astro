@@ -61,22 +61,34 @@
       class="relative w-full overflow-hidden">
 
       <!-- previous button -->
-      <button type="button" class="absolute left-5 top-1/2 z-20 flex rounded-full -translate-y-1/2 items-center justify-center p-2 text-slate-700 transition hover:bg-white/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:outline-offset-0 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:focus-visible:outline-blue-600" aria-label="previous slide" @click="previous()">
-        <svg xmlns="http://www.w3.org/2000/svg" width="3rem" height="3rem" viewBox="0 0 24 24">
-          <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-            <path d="m13 15l-3-3l3-3" />
-            <path d="M12 3c7.2 0 9 1.8 9 9s-1.8 9-9 9s-9-1.8-9-9s1.8-9 9-9" />
-          </g>
+      <button type="button" class="absolute h-12 w-12 md:h-14 md:w-14 lg:h-auto lg:w-auto left-5 top-1/2 z-20 flex rounded-full -translate-y-1/2 items-center justify-center p-2 text-slate-700 transition bg-primary-950/60 hover:bg-primary-950/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:outline-offset-0 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:focus-visible:outline-blue-600" aria-label="previous slide" @click="previous()">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="3rem"
+          height="3rem"
+          viewBox="0 0 32 32"
+        >
+          <path
+            fill="white"
+            stroke="white"
+            d="M10 16L20 6l1.4 1.4l-8.6 8.6l8.6 8.6L20 26z"
+          />
         </svg>
       </button>
 
       <!-- next button -->
-      <button type="button" class="absolute right-5 top-1/2 z-20 flex rounded-full -translate-y-1/2 items-center justify-center p-2 text-slate-700 transition hover:bg-white/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:outline-offset-0 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:focus-visible:outline-blue-600" aria-label="next slide" @click="next()">
-        <svg xmlns="http://www.w3.org/2000/svg" width="3rem" height="3rem" viewBox="0 0 24 24">
-          <g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
-            <path d="m11 9l3 3l-3 3" />
-            <path d="M12 3c7.2 0 9 1.8 9 9s-1.8 9-9 9s-9-1.8-9-9s1.8-9 9-9" />
-          </g>
+      <button type="button" class="absolute h-12 w-12 md:h-14 md:w-14 lg:h-auto lg:w-auto right-5 top-1/2 z-20 flex rounded-full -translate-y-1/2 items-center justify-center p-2 text-slate-700 transition bg-primary-950/60 hover:bg-primary-950/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 active:outline-offset-0 dark:bg-slate-900/40 dark:text-slate-300 dark:hover:bg-slate-900/60 dark:focus-visible:outline-blue-600" aria-label="next slide" @click="next()">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="3rem"
+          height="3rem"
+          viewBox="0 0 32 32"
+        >
+          <path
+            fill="white"
+            stroke="white"
+            d="M22 16L12 26l-1.4-1.4l8.6-8.6l-8.6-8.6L12 6z"
+          />
         </svg>
       </button>
 
