@@ -157,5 +157,6 @@
     "email": "Email",
     "message": "Nachricht",
     "submit": "Einreichen",
-    "cta_form_title": "Wir bringen Sie an Orte"
+    "cta_form_title": "Wir bringen Sie an Orte",
+    "select_language": "Sprache auswählen"
 }

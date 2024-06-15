@@ -157,5 +157,6 @@
   "email": "Email",
   "message": "Message",
   "submit": "Submit",
-  "cta_form_title": "Let's take you places"
+  "cta_form_title": "Let's take you places",
+  "select_language": "Select Language"
 }

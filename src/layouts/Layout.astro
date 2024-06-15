@@ -15,11 +15,18 @@ const { description, title } = Astro.props;
 ---
 
 <!DOCTYPE html>
-<html lang={Astro.currentLocale}
-      x-cloak
-      x-data="{darkMode: localStorage.getItem('darkMode') || localStorage.setItem('darkMode', 'system')}"
-      x-init="$watch('darkMode', val => localStorage.setItem('darkMode', val))"
-      :class="{'dark': darkMode === 'dark' || (darkMode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)}"
+<html
+  lang={Astro.currentLocale}
+  x-cloak
+  x-data="{
+    darkMode: localStorage.getItem('darkMode') || localStorage.setItem('darkMode', 'dark'),
+    langPref: localStorage.getItem('langPref') || localStorage.setItem('langPref', 'en')
+  }"
+  x-init="
+    $watch('darkMode', val => localStorage.setItem('darkMode', val));
+    $watch('langPref', val => localStorage.setItem('langPref', val));
+  "
+  :class="{'dark': darkMode === 'dark' || (darkMode === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches)}"
 >
   <head>
     <meta charset="utf-8" />

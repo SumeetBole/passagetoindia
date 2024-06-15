@@ -21,6 +21,7 @@ module.exports = {
     fontFamily: {
       sans: ['Lancelot', 'David Libre', 'sans-serif'],
       secondary: ['Arapey', 'sans-serif'],
+      inter: ['sans-serif'],
     },
     fontSize: {
       xs: ['0.875rem', '1.25rem'],

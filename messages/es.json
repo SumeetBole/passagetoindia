@@ -157,5 +157,6 @@
  "email": "Correo electrónico",
  "message": "Mensaje",
  "submit": "Entregar",
- "cta_form_title": "Vamos a llevarte a lugares"
+ "cta_form_title": "Vamos a llevarte a lugares",
+ "select_language": "Seleccione el idioma"
 }
