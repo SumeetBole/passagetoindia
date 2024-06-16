@@ -49,3 +49,15 @@ const { description, title } = Astro.props;
     </style>
   </body>
 </html>
+<script>
+  document.addEventListener('DOMContentLoaded', (event) => {
+    const langPref = localStorage.getItem('langPref');
+    if (langPref && langPref != "EN") {
+      const currentPath = window.location.pathname;
+      const langPath = `/${langPref.toLowerCase()}`;
+      if (currentPath !== langPath) {
+        window.location.href = langPath;
+      }
+    }
+  });
+</script>

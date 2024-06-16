@@ -1,0 +1,54 @@
+---
+import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
+import * as m from "../../../paraglide/messages.js"
+
+const slug = 'tranquil-trails';
+const header= m.tranquil_trails();
+const assetPath = `/assets/experiences/${slug}`;
+
+const images = [
+  {
+    src: `/tea-plantations.webp`,
+    alt: m.tea_plantations(),
+    subtitle: m.tea_plantations_desc(),
+    place: m.tea_plantations_place()
+  },
+  {
+    src: `/vanilla-plantations.webp`,
+    alt: m.vanilla_plantations(),
+    subtitle: m.vanilla_plantations_desc(),
+    place: m.vanilla_plantations_place()
+  },
+  {
+    src: `/coffee-plantations.webp`,
+    alt: m.coffee_plantations(),
+    subtitle: m.coffee_plantations_desc(),
+    place: m.coffee_plantations_place()
+  },
+];
+
+const heroImage = {
+  src: `/main.webp`,
+  alt: 'Lorem ipsum',
+}
+
+const heroTitle = m.tranquil_trails()
+const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+
+const title = m.tranquil_trails_title()
+const description = m.tranquil_trails_desc()
+const highlightsDescription = m.tranquil_trails_highlight_desc()
+---
+
+<ExperiencesLayout
+  slug = {slug}
+  header = {header}
+  assetPath = {assetPath}
+  heroImage = {heroImage}
+  heroTitle = {heroTitle}
+  heroSubtitle = {heroSubtitle}
+  title = {title}
+  description = {description}
+  highlightsDescription = {highlightsDescription}
+  images = {images}
+/>

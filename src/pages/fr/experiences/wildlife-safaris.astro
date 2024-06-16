@@ -1,0 +1,53 @@
+---
+import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
+import * as m from "../../../paraglide/messages.js"
+
+const slug = 'wildlife-safaris';
+const header= m.wildlife_safaris();
+const assetPath = `/assets/experiences/${slug}`;
+
+const images = [
+  {
+    src: `/elephant.webp`,
+    alt: m.tuskers(),
+    subtitle: m.tuskers_desc(),
+    place: m.tuskers_place()
+  },
+  {
+    src: `/tiger.webp`,
+    alt: m.tiger_spot(),
+    subtitle: m.tiger_spot_desc(),
+    place: m.tiger_spot_place()
+  },
+  {
+    src: `/bird.webp`,
+    alt: m.bird_watching(),
+    subtitle: m.bird_watching_desc(),
+    place: m.bird_watching_place()
+  },
+];
+
+const heroImage = {
+  src: `/main.webp`,
+  alt: 'Lorem ipsum',
+}
+const heroTitle = m.wildlife_safaris()
+const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+
+const title = m.wildlife_safaris_title()
+const description = m.wildlife_safaris_desc()
+const highlightsDescription = m.wildlife_safaris_highlishts_title()
+---
+
+<ExperiencesLayout
+  slug = {slug}
+  header = {header}
+  assetPath = {assetPath}
+  heroImage = {heroImage}
+  heroTitle = {heroTitle}
+  heroSubtitle = {heroSubtitle}
+  title = {title}
+  description = {description}
+  highlightsDescription = {highlightsDescription}
+  images = {images}
+/>

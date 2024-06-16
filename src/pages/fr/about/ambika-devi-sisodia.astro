@@ -1,0 +1,18 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import * as m from "../../../paraglide/messages.js";
+
+const person = {
+  name: 'Ambika Devi Sisodia',
+  image: '/assets/team/ambika-devi-sisodia.webp',
+  bio: m.ambika_devi_sisodia()
+}
+---
+
+<Layout title={person.name}>
+  <div class="flex flex-col gap-4 w-full items-center justify-center px-10">
+    <img src={person.image} alt={person.name} class="rounded-3xl w-80"/>
+    <h2 class="font-black text-2xl">{person.name}</h2>
+    <p class="px-10 lg:px-20 text-justify font-light">{person.bio}</p>
+  </div>
+</Layout>
