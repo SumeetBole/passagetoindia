@@ -52,11 +52,17 @@ const { description, title } = Astro.props;
 <script>
   document.addEventListener('DOMContentLoaded', (event) => {
     const langPref = localStorage.getItem('langPref');
-    if (langPref && langPref != "EN") {
-      const currentPath = window.location.pathname;
-      const langPath = `/${langPref.toLowerCase()}`;
-      if (!currentPath.startsWith(langPath)) {
-        window.location.href = langPath;
+    const currentPath = window.location.pathname;
+    if (langPref) {
+      if (langPref === "EN") {
+        if (!currentPath.startsWith('/')) {
+          window.location.href = '/';
+        }
+      } else {
+        const langPath = `/${langPref.toLowerCase()}`;
+        if (!currentPath.startsWith(langPath)) {
+          window.location.href = langPath;
+        }
       }
     }
   });
