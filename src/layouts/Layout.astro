@@ -55,7 +55,7 @@ const { description, title } = Astro.props;
     if (langPref && langPref != "EN") {
       const currentPath = window.location.pathname;
       const langPath = `/${langPref.toLowerCase()}`;
-      if (currentPath !== langPath) {
+      if (!currentPath.startsWith(langPath)) {
         window.location.href = langPath;
       }
     }
