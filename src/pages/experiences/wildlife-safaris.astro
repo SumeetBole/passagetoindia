@@ -28,15 +28,40 @@ const images = [
 ];
 
 const heroImage = {
-  src: `/main.webp`,
-  alt: 'Lorem ipsum',
+  src: `/birds.png`,
+  alt: 'Wildlife Safari',
 }
 const heroTitle = m.wildlife_safaris()
-const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+const heroSubtitle = m.wildlife_safaris_hero_sub()
 
 const title = m.wildlife_safaris_title()
 const description = m.wildlife_safaris_desc()
 const highlightsDescription = m.wildlife_safaris_highlishts_title()
+
+const buttonLabel = m.button_label();
+const buttonLink = "/contact";
+
+const Label1 = " Ready for the wild? Plan an ultimate wildlife adventure.";
+const Label2 = " Contact us for more information.";
+
+const faqs = [
+  {
+    id: "1",
+    name: " What types of wildlife can I expect to see on these safaris? ",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "2",
+    name: " Can I book a private safari for a more personalized experience?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "3",
+    name: "Are the safaris conducted in open vechiles or closed vehicles?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  }
+];
+
 ---
 
 <ExperiencesLayout
@@ -50,4 +75,9 @@ const highlightsDescription = m.wildlife_safaris_highlishts_title()
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
+  buttonLabel={buttonLabel}
+  buttonLink={buttonLink}
+  Label1={Label1}
+  Label2={Label2}
+  faqs={faqs}
 />

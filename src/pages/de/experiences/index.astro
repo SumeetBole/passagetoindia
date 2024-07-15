@@ -3,6 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import { Image } from "astro:assets"
 import * as m from "../../../paraglide/messages.js"
 import { languageTag } from '../../../paraglide/runtime';
+import Testimonials from '../../../components/home/Testimonials.astro';
 
 const lang = languageTag() !== 'en' ? `/${languageTag()}` : '';
 
@@ -47,11 +48,11 @@ const images = [
 >
   <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
     <div class="flex flex-col gap-4 sm:gap-6">
-      <h1 class="text-4xl font-medium sm:text-5xl lg:text-6xl mt-20">{m.experiences()}</h1>
-      <p class=" flex justify-center text-primary-950/70 dark:text-primary-200/70 text-lg px-6 sm:text-xl">
+      <h1 class="text-4xl font-medium sm:text-5xl lg:text-5xl mt-20">{m.experiences()}</h1>
+      <p class=" flex justify-center text-justify text-primary-950/70 dark:text-primary-200/70 text-md px-6 sm:text-xl">
        {m.experiences_desc()}
       </p>
-      <h1 class="text-3xl font-medium tracking-tight sm:text-5xl lg:text-6xl mt-24">{m.unique_travel_exp()}</h1>
+      <h1 class="text-3xl font-medium tracking-tight sm:text-5xl lg:text-5xl mt-24">{m.unique_travel_exp()}</h1>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
         {images.map(image => (
           <a href={lang+"/experiences"+image.href} class="flex group flex-col items-center mb-8">
@@ -67,6 +68,7 @@ const images = [
           </a>
         ))}
       </div>
+      <Testimonials/>
     </div>
   </div>
 </Layout>

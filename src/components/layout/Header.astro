@@ -17,34 +17,21 @@ const links = [
   },
   {
     ref: '03',
-    name: m.about,
-    href: '/about',
+    name:  m.destination(),
+    href: '/',
   },
   {
     ref: '04',
-    name: m.contact(),
-    href: '/contact',
+    name: m.about_us(),
+    href: '/about',
   },
-  {
-    ref: '05',
-    name: m.destinations(),
-    href: '/destinations',
-  },
-  {
-    ref: '06',
-    name: m.travel_info(),
-    href: '/travel-info',
-  },
-  {
-    ref: '07',
-    name: m.blogs(),
-    href: '/blogs',
-  },
+
 ];
 ---
 
 <header
-  x-data="{ open: false }"
+  x-data="{ open: false, darkMode: localStorage.getItem('darkMode') || 'light' }"
+  x-init="$watch('darkMode', value => localStorage.setItem('darkMode', value)); if (darkMode === 'dark') document.documentElement.classList.add('dark'); else document.documentElement.classList.remove('dark');"
   class="transition"
   :class="{ 'bg-primary-500/10 dark:bg-primary-400/10': open, 'bg-primary-50 dark:bg-primary-950': !(open) }"
 >
@@ -72,7 +59,7 @@ const links = [
     </div>
 
     <!-- Navigation -->
-    <div class="hidden lg:inline-flex justify-center gap-8 items-center">
+    <div class="hidden lg:hidden justify-center gap-8 items-center">
       {
         links.slice(0,4).map((link) => (
           <a
@@ -141,7 +128,7 @@ const links = [
       >
         <span class="sr-only">{m.select_language()}</span>
         <p
-          class="font-secondary tracking-wide text-xl"
+          class="font-primary tracking-wide text-lg"
           x-text="langPref"
         />
 
@@ -154,7 +141,7 @@ const links = [
           <template x-for="(lang, index) in languages" :key="index">
             <a
               :href="langCode.at(index) === 'EN' ? '/' : '/' + langCode.at(index).toLowerCase()"
-              class="flex flex-row font-secondary text-primary-950 dark:text-primary-200 group text-lg font-medium hover:underline transition focus-visible:outline-none pb-2"
+              class="flex flex-row font-primary text-950/70 dark:text-200/70 group text-lg font-medium hover:underline transition focus-visible:outline-none pb-2"
               @click="langPref = langCode.at(index); openLangSelector = false; localStorage.setItem('langPref', langCode.at(index));"
               x-text="lang + ' ( ' + langCode.at(index) + ' )'"
             />
@@ -167,7 +154,8 @@ const links = [
         type="button"
         class="text-primary-950 dark:text-primary-200 hover:bg-primary-500/10 dark:hover:bg-primary-400/10 ring-primary-950 inline-flex h-14 w-14 items-center justify-center rounded-full transition focus:outline-none focus-visible:ring-2"
         x-data
-        @click="darkMode === 'dark' ? darkMode = 'light' : darkMode = 'dark'"
+        @click="darkMode === 'dark' ? darkMode = 'light' : darkMode = 'dark'; if (darkMode === 'dark') document.documentElement.classList.add('dark'); else document.documentElement.classList.remove('dark');"
+
       >
         <span class="sr-only">Toggle theme mode</span>
         <svg
@@ -203,7 +191,7 @@ const links = [
       <!-- Toggle menu -->
       <button
         type="button"
-        class="lg:hidden text-primary-950 dark:text-primary-200 hover:bg-primary-500/10 dark:hover:bg-primary-400/10 ring-primary-950 inline-flex h-14 w-14 items-center justify-center rounded-full transition focus:outline-none focus-visible:ring-2"
+        class="text-primary-950 dark:text-primary-200 hover:bg-primary-500/10 dark:hover:bg-primary-400/10 ring-primary-950 inline-flex h-14 w-14 items-center justify-center rounded-full transition focus:outline-none focus-visible:ring-2"
         @click="open = !open"
         @mousedown="if (open) $event.preventDefault()"
         aria-controls="website-menu"
@@ -213,7 +201,7 @@ const links = [
         <span class="sr-only">Toggle menu</span>
         <svg
           x-cloak
-          class="h-10 w-10"
+          class="h-8 w-8"
           :class="{ 'hidden': open, 'block': !(open) }"
           xmlns="http://www.w3.org/2000/svg"
           fill="currentColor"
@@ -224,7 +212,7 @@ const links = [
         </svg>
         <svg
           x-cloak
-          class="h-10 w-10"
+          class="h-8 w-8"
           :class="{ 'block': open, 'hidden': !(open) }"
           xmlns="http://www.w3.org/2000/svg"
           fill="currentColor"
@@ -250,19 +238,19 @@ const links = [
     x-collapse.duration.500ms
   >
     <div class="grid grid-cols-1 gap-16 pb-24 pt-6 lg:grid-cols-2 lg:pt-12">
-
+      <img src="/assets/navbar/navbar.jpg" alt="navbar" class="rounded-3xl w-[500px] h-[550px]"/>
       <!-- Navigation -->
       <nav class="divide-primary-900/10 dark:divide-primary-300/10 flex flex-col gap-1 divide-y">
         {
           links.map((link) => (
             <a
               href={lang+link.href}
-              class="text-primary-950 dark:text-primary-200 group inline-flex py-6 text-3xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8 sm:text-4xl"
+              class="text-primary-950/70 dark:text-primary-200/70 group inline-flex py-6 text-3xl font-medium tracking-tight transition focus-visible:outline-none sm:py-8 sm:text-4xl"
             >
-              <div class="group-focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 flex flex-1 items-center justify-between rounded-3xl group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2">
+              <div class="group-focus-visible:outline-primary-950 dark:group-focus-visible:outline-primary-200 flex flex-1 items-center justify-between rounded-3xl group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 ">
                 <div class="flex items-center gap-6">
                   <span class="font-secondary text-sm tracking-wide">{link.ref}</span>
-                  <span class="group-hover:underline">{link.name}</span>
+                  <span class="hover:underline hover:text-[#476735] dark:hover:dark:text-[#C5DCA9]">{link.name}</span>
                 </div>
                 <svg
                   class="text-primary-600 dark:text-primary-400 h-6 w-6 sm:h-8 sm:w-8"

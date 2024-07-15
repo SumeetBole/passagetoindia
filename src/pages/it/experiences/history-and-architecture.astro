@@ -8,10 +8,10 @@ const assetPath = `/assets/experiences/${slug}`;
 
 const images = [
   {
-    src: `/stone-chariot.webp`,
-    alt: m.stone_chariot(),
-    subtitle: m.stone_chariot_desc(),
-    place: m.stone_chariot_place()
+    src: `/ruins-of-the-dynasty.webp`,
+    alt: m.ruins_of_the_dynasty(),
+    subtitle: m.ruins_of_dynasty_desc(),
+    place: m.ruins_of_dynasty_place()
   },
   {
     src: `/taj-mahal.webp`,
@@ -37,6 +37,30 @@ const heroSubtitle = m.taj_mahal_place()
 const title = m.history_and_architecture_title()
 const description = m.history_and_architecture_desc()
 const highlightsDescription = m.history_and_architecture_highlights_desc()
+
+const buttonLabel = "Contact us";
+const buttonLink = "/contact";
+
+const Label1 = " Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+const Label2 = " Contact us for more information.";
+
+const faqs = [
+  {
+    id: "1",
+    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "2",
+    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "3",
+    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  }
+];
 ---
 
 <ExperiencesLayout
@@ -50,4 +74,10 @@ const highlightsDescription = m.history_and_architecture_highlights_desc()
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
+  buttonLabel={buttonLabel}
+  buttonLink={buttonLink}
+  Label1={Label1}
+  Label2={Label2}
+  faqs={faqs}
 />
+

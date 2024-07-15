@@ -19,8 +19,8 @@ module.exports = {
       primary: colors.stone,
     },
     fontFamily: {
-      sans: ['Lancelot', 'David Libre', 'sans-serif'],
-      secondary: ['Arapey', 'sans-serif'],
+      sans: ['Playfair Display', 'David Libre', 'sans-serif'],
+      secondary: ['Playfair Display', 'Playfair Display'],
       inter: ['sans-serif'],
     },
     fontSize: {

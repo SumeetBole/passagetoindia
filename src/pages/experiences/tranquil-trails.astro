@@ -33,11 +33,36 @@ const heroImage = {
 }
 
 const heroTitle = m.tranquil_trails()
-const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+const heroSubtitle =m.tranquil_trails_hero_sub()
+
 
 const title = m.tranquil_trails_title()
 const description = m.tranquil_trails_desc()
 const highlightsDescription = m.tranquil_trails_highlight_desc()
+
+const buttonLabel = "Contact us";
+const buttonLink = "/contact";
+
+const Label1 = " Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+const Label2 = " Contact us for more information.";
+
+const faqs = [
+  {
+    id: "1",
+    name: "What is the best time of year to take the Tranquil Trails tour?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "2",
+    name: "What should I pack for the Tranquil Trails tour?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "3",
+    name: "Is there any guided meditation or yoga included in this tour?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  }
+];
 ---
 
 <ExperiencesLayout
@@ -51,4 +76,9 @@ const highlightsDescription = m.tranquil_trails_highlight_desc()
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
+  buttonLabel={buttonLabel}
+  buttonLink={buttonLink}
+  Label1={Label1}
+  Label2={Label2}
+  faqs={faqs}
 />

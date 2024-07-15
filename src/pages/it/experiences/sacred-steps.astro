@@ -1,6 +1,6 @@
 ---
 import ExperiencesLayout from '../../../layouts/ExperiencesLayout.astro';
-import * as m from "../../../paraglide/messages.js"
+import * as m from "../../../paraglide/messages.js";
 
 const slug = 'sacred-steps';
 const header= m.sacred_steps();
@@ -29,14 +29,38 @@ const images = [
 
 const heroImage = {
   src: `/main.webp`,
-  alt: "Lorem ipsum",
+  alt: "Sacred Step",
 }
 const heroTitle = m.sacred_steps();
-const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+const heroSubtitle = m.sacred_steps_hero_sub()
 
-const title = "Lorem ipsum dolor sit amet"
-const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
-const highlightsDescription = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor."
+const title = m.sacred_steps_title()
+const description = m.sacred_steps_desc()
+const highlightsDescription =m.sacred_steps_highlights_desc()
+
+const buttonLabel = "Contact us";
+const buttonLink = "/contact";
+
+const Label1 = " Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+const Label2 = " Contact us for more information.";
+
+const faqs = [
+  {
+    id: "1",
+    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "2",
+    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "3",
+    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  }
+];
 ---
 
 <ExperiencesLayout
@@ -50,4 +74,9 @@ const highlightsDescription = "Lorem ipsum dolor sit amet, consectetur adipiscin
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
+  buttonLabel={buttonLabel}
+  buttonLink={buttonLink}
+  Label1={Label1}
+  Label2={Label2}
+  faqs={faqs}
 />

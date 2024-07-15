@@ -28,15 +28,39 @@ const images = [
 ];
 
 const heroImage = {
-  src: `/main.webp`,
-  alt: 'Lorem ipsum',
+  src: `/main.jpg`,
+  alt: 'Cultural Journey',
 }
 const heroTitle = m.cultural_journey()
-const heroSubtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+const heroSubtitle = m.cultural_journey_hero_sub()
 
-const title = "Lorem ipsum dolor sit amet"
-const description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
-const highlightsDescription = "Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor."
+const title = m.cultural_journey_title()
+const description = m.cultural_journey_desc()
+const highlightsDescription = m.cultural_journey_highlights_desc()
+
+const buttonLabel = "Contact us";
+const buttonLink = "/contact";
+
+const Label1 = " Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
+const Label2 = " Contact us for more information.";
+
+const faqs = [
+  {
+    id: "1",
+    name: "Will there be opportunities to interact with local communities?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "2",
+    name: "Are meals included, and will I get to try local cuisine?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    id: "3",
+    name: "Can I participate in traditional festivals during the tour?",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  }
+];
 ---
 
 <ExperiencesLayout
@@ -50,4 +74,9 @@ const highlightsDescription = "Lorem ipsum dolor sit amet, consectetur adipiscin
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
+  buttonLabel={buttonLabel}
+  buttonLink={buttonLink}
+  Label1={Label1}
+  Label2={Label2}
+  faqs={faqs}
 />
