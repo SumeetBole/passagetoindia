@@ -5,20 +5,25 @@ import * as m from "../../paraglide/messages.js"
 <section class="py-16 sm:py-20">
   <div class="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:max-w-7xl lg:px-8">
     <div
-      class="bg-primary-500/10 dark:bg-primary-400/10 flex flex-col items-center gap-8 rounded-3xl px-5 py-16 sm:gap-10"
+      class="relative rounded-3xl px-5 py-28 sm:py-44"
+      style="background-image: url('/public/assets/carousel/tea-light.webp'); background-size: cover; background-position: center; height: 500px; "
     >
-      <div class="flex flex-col gap-4 sm:gap-6">
-        <h2 class="mx-auto max-w-lg text-3xl font-medium tracking-tight sm:text-4xl">
+      <!-- Background overlay with reduced opacity -->
+      <div class="absolute inset-0 bg-black/50 rounded-3xl pointer-events-none"></div>
+      
+      <div class="relative z-10 flex flex-col gap-4 sm:gap-6">
+        <h2 class="mx-auto max-w-2xl text-3xl font-medium tracking-tight sm:text-3xl text-white">
           {m.home_cta_header()}
         </h2>
-        <p class="text-primary-950/70 dark:text-primary-200/70 mx-auto max-w-2xl text-lg">
+        <p class="text-primary-200 dark:text-primary-200  mx-auto max-w-2xl text-lg">
           {m.home_cta_desc()} 
         </p>
       </div>
-      <a
-        href="contact"
-        class="bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-5 py-3 text-lg font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
-      >
+      <div class="relative z-10">
+        <a
+          href="contact"
+          class="bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-5 py-3 text-lg font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+        >
         {m.contact_us()}
       </a>
     </div>
