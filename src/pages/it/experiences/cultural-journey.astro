@@ -28,7 +28,7 @@ const images = [
 ];
 
 const heroImage = {
-  src: `/main.jpg`,
+  src: `/main.webp`,
   alt: 'Cultural Journey',
 }
 const heroTitle = m.cultural_journey()
@@ -38,29 +38,51 @@ const title = m.cultural_journey_title()
 const description = m.cultural_journey_desc()
 const highlightsDescription = m.cultural_journey_highlights_desc()
 
-const buttonLabel = "Contact us";
-const buttonLink = "/contact";
+const buttonLabel1 = m.button_label();
+const buttonLink1 = "/contact";
 
-const Label1 = " Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
-const Label2 = " Contact us for more information.";
+const Label1 = m.cultural_journey_label_1();
+const Label2 =  m.cultural_journey_label_2();
 
 const faqs = [
   {
     id: "1",
-    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.cultural_journey_faq_question_1(),
+    description: m.cultural_journey_faq_answer_1()
   },
   {
     id: "2",
-    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.cultural_journey_faq_question_2(),
+    description: m.cultural_journey_faq_answer_2()
   },
   {
     id: "3",
-    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.cultural_journey_faq_question_3(),
+    description: m.cultural_journey_faq_answer_3()
   }
 ];
+
+const itineraryImage = {
+  src1: `/cultural_journey_itinerary.webp`,
+  alt1: 'Mysuru Dasara',
+}
+
+const itineraryTitle = m.cultural_journey_itinerary_title();
+const itinerarySubTitle = m.cultural_journey_itinerary_subtitle();
+const itineraryDescription = m.cultural_journey_itinerary_description();
+const duration = m.duration();
+const days = m.cultural_journey_days();
+const bestTime = m.best_time_to_visit();
+const month1 = "Jan";
+const month2 = "Sep";
+const month3 = "Oct";
+const month4 = "Nov";
+const month5 = "Dec";
+const citiesCovered = m.cities_covered();
+const citiesName = "Bangalore, Mysore, Kabini, Coorg, Munnar, Kumarakom, Madurai, Cochin";
+
+const buttonLabel2 = m.explore_more();
+const buttonLink2 = "/";
 ---
 
 <ExperiencesLayout
@@ -74,9 +96,25 @@ const faqs = [
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
-  buttonLabel={buttonLabel}
-  buttonLink={buttonLink}
+  buttonLabel1={buttonLabel1}
+  buttonLink1={buttonLink1}
   Label1={Label1}
   Label2={Label2}
   faqs={faqs}
+  itineraryImage={itineraryImage}
+  itineraryTitle={itineraryTitle}
+  itinerarySubTitle={itinerarySubTitle}
+  itineraryDescription={itineraryDescription}
+  duration={duration}
+  days={days}
+  bestTime={bestTime}
+  month1={month1}
+  month2={month2}
+  month3={month3}
+  month4={month4}
+  month5={month5}
+  citiesCovered={citiesCovered}
+  citiesName={citiesName}
+  buttonLabel2={buttonLabel2}
+  buttonLink2={buttonLink2}
 />

@@ -28,7 +28,7 @@ const images = [
 ];
 
 const heroImage = {
-  src: `/birds.png`,
+  src: `/birds.webp`,
   alt: 'Wildlife Safari',
 }
 const heroTitle = m.wildlife_safaris()
@@ -38,30 +38,51 @@ const title = m.wildlife_safaris_title()
 const description = m.wildlife_safaris_desc()
 const highlightsDescription = m.wildlife_safaris_highlishts_title()
 
-const buttonLabel = m.button_label();
-const buttonLink = "/contact";
+const buttonLabel1 = m.button_label();
+const buttonLink1 = "/contact";
 
-const Label1 = " Ready for the wild? Plan an ultimate wildlife adventure.";
-const Label2 = " Contact us for more information.";
+const Label1 =  m.wildlife_safaris_label_1();
+const Label2 =  m.wildlife_safaris_label_2();
 
 const faqs = [
   {
     id: "1",
-    name: " What types of wildlife can I expect to see on these safaris? ",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.wildlife_safaris_faq_question_1() ,
+    description: m.wildlife_safaris_faq_answer_1()
   },
   {
     id: "2",
-    name: " Can I book a private safari for a more personalized experience?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name:  m.wildlife_safaris_faq_question_2(),
+    description: m.wildlife_safaris_faq_answer_2()
   },
   {
     id: "3",
-    name: "Are the safaris conducted in open vechiles or closed vehicles?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.wildlife_safaris_faq_question_3(),
+    description: m.wildlife_safaris_faq_answer_3()
   }
 ];
 
+const itineraryImage = {
+  src1: `/wildlife_safaris_itinerary.webp`,
+  alt1: 'Tiger',
+}
+
+const itineraryTitle = m.wildlife_safaris_itinerary_title();
+const itinerarySubTitle = m.wildlife_safaris_itinerary_subtitle();
+const itineraryDescription = m.wildlife_safaris_itinerary_description();
+const duration = m.duration();
+const days = m.wildlife_safaris_days();
+const bestTime = m.best_time_to_visit();
+const month1 = "Jan";
+const month2 = "Sep";
+const month3 = "Oct";
+const month4 = "Nov";
+const month5 = "Dec";
+const citiesCovered = m.cities_covered();
+const citiesName = "Delhi, Uttarakhand, Rajasthan, Bharatpur, Jabalpur, Madhya Pradesh, Maharashtra, Guwahati, Assam";
+
+const buttonLabel2 = m.explore_more();
+const buttonLink2 = "/";
 ---
 
 <ExperiencesLayout
@@ -75,10 +96,25 @@ const faqs = [
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
-  buttonLabel={buttonLabel}
-  buttonLink={buttonLink}
+  buttonLabel1={buttonLabel1}
+  buttonLink1={buttonLink1}
   Label1={Label1}
   Label2={Label2}
   faqs={faqs}
-
+  itineraryImage={itineraryImage}
+  itineraryTitle={itineraryTitle}
+  itinerarySubTitle={itinerarySubTitle}
+  itineraryDescription={itineraryDescription}
+  duration={duration}
+  days={days}
+  bestTime={bestTime}
+  month1={month1}
+  month2={month2}
+  month3={month3}
+  month4={month4}
+  month5={month5}
+  citiesCovered={citiesCovered}
+  citiesName={citiesName}
+  buttonLabel2={buttonLabel2}
+  buttonLink2={buttonLink2}
 />

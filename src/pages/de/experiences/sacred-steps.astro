@@ -29,7 +29,7 @@ const images = [
 
 const heroImage = {
   src: `/main.webp`,
-  alt: "Lorem ipsum",
+  alt: "Sacred Step",
 }
 const heroTitle = m.sacred_steps();
 const heroSubtitle = m.sacred_steps_hero_sub()
@@ -38,29 +38,51 @@ const title = m.sacred_steps_title()
 const description = m.sacred_steps_desc()
 const highlightsDescription =m.sacred_steps_highlights_desc()
 
-const buttonLabel = "Contact us";
-const buttonLink = "/contact";
+const buttonLabel1 = m.button_label();
+const buttonLink1 = "/contact";
 
-const Label1 = " Lorem ipsum dolor sit amet, consectetur adipiscing elit.";
-const Label2 = " Contact us for more information.";
+const Label1 = m.sacred_steps_label_1();
+const Label2 =  m.sacred_steps_label_2();
 
 const faqs = [
   {
     id: "1",
-    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.sacred_steps_faq_question_1(),
+    description: m.sacred_steps_faq_answer_1()
   },
   {
     id: "2",
-    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.sacred_steps_faq_question_2(),
+    description: m.sacred_steps_faq_answer_2()
   },
   {
     id: "3",
-    name: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.?",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    name: m.sacred_steps_faq_question_3(),
+    description: m.sacred_steps_faq_answer_3()
   }
 ];
+
+const itineraryImage = {
+  src1: `/sacred_steps_itinerary.webp`,
+  alt1: 'Temple',
+}
+
+const itineraryTitle = m.sacred_steps_itinerary_title();
+const itinerarySubTitle = m.sacred_steps_itinerary_subtitle();
+const itineraryDescription = m.sacred_steps_itinerary_description();
+const duration = m.duration();
+const days = m.sacred_steps_days();
+const bestTime = m.best_time_to_visit();
+const month1 = "Oct";
+const month2 = "Nov";
+const month3 = "Dec";
+const month4 = "Jan";
+const month5 = "Feb";
+const citiesCovered = m.cities_covered();
+const citiesName = "Amritsar, Khajuraho, Bhubaneshwar, Konark, Chennai, Mahabalipuram, Srirangapatna, Mysore, Madurai, Rameswaram";
+
+const buttonLabel2 = m.explore_more();
+const buttonLink2 = "/";
 ---
 
 <ExperiencesLayout
@@ -74,9 +96,25 @@ const faqs = [
   description = {description}
   highlightsDescription = {highlightsDescription}
   images = {images}
-  buttonLabel={buttonLabel}
-  buttonLink={buttonLink}
+  buttonLabel1={buttonLabel1}
+  buttonLink1={buttonLink1}
   Label1={Label1}
   Label2={Label2}
   faqs={faqs}
+  itineraryImage={itineraryImage}
+  itineraryTitle={itineraryTitle}
+  itinerarySubTitle={itinerarySubTitle}
+  itineraryDescription={itineraryDescription}
+  duration={duration}
+  days={days}
+  bestTime={bestTime}
+  month1={month1}
+  month2={month2}
+  month3={month3}
+  month4={month4}
+  month5={month5}
+  citiesCovered={citiesCovered}
+  citiesName={citiesName}
+  buttonLabel2={buttonLabel2}
+  buttonLink2={buttonLink2}
 />

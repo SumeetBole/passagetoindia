@@ -27,15 +27,35 @@ interface Props {
     place: string
     href?: string
   }[]
-  buttonLabel: string;  
-  buttonLink: string;  
+  buttonLabel1: string;  
+  buttonLink1: string;  
   Label1: string;
   Label2: string; 
+  itineraryImage: {
+    src1: string
+    alt1: string
+  }
+  itineraryTitle: string;
+  itinerarySubTitle: string;
+  itineraryDescription: string;
+  duration: string;
+  days: string;
+  bestTime: string;
+  month1: string;
+  month2: string;
+  month3: string;
+  month4: string;
+  month5: string;
+  citiesCovered: string;
+  citiesName: string;
+  buttonLabel2: string;
+  buttonLink2: string;
   faqs: {
     id: string;
     name: string;
     description: string;
   }[]
+ 
 
 }
 
@@ -50,10 +70,26 @@ const {
   description,
   highlightsDescription,
   images,
-  buttonLabel, 
-  buttonLink,
+  buttonLabel1, 
+  buttonLink1,
   Label1,
   Label2,
+  itineraryImage,
+  itineraryTitle,
+  itinerarySubTitle,
+  itineraryDescription,
+  duration,
+  days,
+  bestTime,
+  month1,
+  month2,
+  month3,
+  month4,
+  month5,
+  citiesCovered,
+  citiesName,
+  buttonLabel2,
+  buttonLink2,
   faqs = []
 } = Astro.props;
 
@@ -163,44 +199,44 @@ const {
     </div>
       
 <!--Itinerary Section-->
-<div class="flex flex-col gap-8 my-12 mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
-  <div class="text-left pl-4 md:pl-0">
-    <h2 class="text-2xl md:text-4xl font-base">Wildlife encounters itinerary</h2>
-    <p class="text-lg sm:text-xl text-primary-950/70 dark:text-primary-200/70 mt-2">Get onboard with us for a journey through India’s majestic national parks.</p>
+<div class="flex flex-col gap-8 my-28 mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
+  <div class="text-left ">
+    <h2 class="text-2xl md:text-4xl font-base">{itineraryTitle}</h2>
+    <p class="text-lg sm:text-xl text-justify text-primary-950/70 dark:text-primary-200/70 mt-2">{itinerarySubTitle}</p>
   </div>
   <div class="flex flex-col xl:flex-row items-center justify-center md:justify-start gap-8">
     <Image
-    src={assetPath + heroImage.src}
-    alt="Wildlife encounters itinerary"
-    width={300}
-    height={350}
-    className="w-[280px] h-[400px]  md:w-[620px] md:h-[300px] lg:w-[850px] lg:h-[450px] xl:w-[400px] xl:h-[400px] object-cover rounded-lg"
+    src={assetPath + itineraryImage.src1}
+    alt={itineraryImage.alt1}
+    width={400}
+    height={400}
+    class=" rounded-lg w-full sm:w-2/3 md:w-1/2 lg:w-1/3 "
   />
     <div class="md:w-full ">
-      <p class="md:text-left text-justify text-lg sm:text-xl text-primary-950/70 dark:text-primary-200/70 mb-8">This itinerary provides a comprehensive tour of India’s major national parks, offering a variety of wildlife experiences and scenic landscapes.</p>
+      <p class="md:text-left text-justify text-lg sm:text-xl text-primary-950/70 dark:text-primary-200/70 mb-8">{itineraryDescription}</p>
       <div class="mt-2">
         <div class="flex flex-col sm:flex-row justify-left gap-8 mb-8"> <!-- Stacked on small screens -->
           <div class="text-left">
-            <p class="text-gray-400 dark:text-primary-200/70 text-lg sm:text-xl font-base">Duration</p>
-            <p class="text-primary-950/70 dark:text-primary-200/70 text-lg sm:text-3xl font-base">14 days</p>
+            <p class="text-gray-400 dark:text-primary-200/70 text-lg sm:text-xl font-base">{duration}</p>
+            <p class="text-primary-950/70 dark:text-primary-200/70 text-lg sm:text-3xl font-base">{days}</p>
           </div>
           <div class="text-left">
-            <p class="text-gray-400 dark:text-primary-200/70 text-lg sm:text-xl font-medium">Best time to visit</p>
+            <p class="text-gray-400 dark:text-primary-200/70 text-lg sm:text-xl font-medium">{bestTime}</p>
             <div class="flex gap-2 text-lg sm:text-xl">
-              <span class="md:px-3 md:py-3 px-2 py-1 bg-gray-200 rounded">Jan</span>
-              <span class="md:px-3 md:py-3 px-2 py-1 bg-gray-200 rounded">Sep</span>
-              <span class="md:px-3 md:py-3 px-2 py-1 bg-gray-200 rounded">Oct</span>
-              <span class="md:px-3 md:py-3 px-2 py-1 bg-gray-200 rounded">Nov</span>
-              <span class="md:px-3 md:py-3 px-2 py-1 bg-gray-200 rounded">Dec</span>
+              <span class="md:px-3 md:py-3 px-2 py-1 bg-primary-500/10 dark:bg-primary-400/10 rounded">{month1}</span>
+              <span class="md:px-3 md:py-3 px-2 py-1 bg-primary-500/10 dark:bg-primary-400/10 rounded">{month2}</span>
+              <span class="md:px-3 md:py-3 px-2 py-1 bg-primary-500/10 dark:bg-primary-400/10 rounded">{month3}</span>
+              <span class="md:px-3 md:py-3 px-2 py-1 bg-primary-500/10 dark:bg-primary-400/10 rounded">{month4}</span>
+              <span class="md:px-3 md:py-3 px-2 py-1 bg-primary-500/10 dark:bg-primary-400/10 rounded">{month5}</span>
             </div>
           </div>
         </div>
         <div class="mt-4 text-left text-lg sm:text-xl">
-          <p class="text-gray-400 font-base">Cities covered</p>
-          <p class="md:text-left text-justify text-primary-950/70 dark:text-primary-200/70 font-base">Delhi, Uttarakhand, Rajasthan, Bharatpur, Jabalpur, Madhya Pradesh, Maharashtra, Guwahati, Assam</p>
+          <p class="text-gray-400 font-base">{citiesCovered}</p>
+          <p class="md:text-left text-justify text-primary-950/70 dark:text-primary-200/70 font-base">{citiesName}</p>
         </div>
        <div class="mt-6 text-center xl:text-left"> <!-- Center on small screens, left on medium and larger -->
-          <a href="#" class="inline-block bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 text-white dark:text-primary-950 rounded-full px-8 py-3 text-lg font-medium transition">Explore more</a>
+          <a href={buttonLink2} class="inline-block bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 text-white dark:text-primary-950 rounded-full px-8 py-3 text-lg font-medium transition">{buttonLabel2}</a>
         </div>
       </div>
     </div>
@@ -208,7 +244,7 @@ const {
 </div>
 
   <!--Contact US Section -->
-    <div class="flex flex-col xl:flex-row justify-center xl:justify-between items-center xl:items-start mt-32 ml-4 sm:ml-12 md:ml-24 mr-4 sm:mr-12 md:mr-28 space-y-4 xl:space-y-0 xl:space-x-12">
+    <div class="flex flex-col xl:flex-row justify-center xl:justify-between items-center xl:items-start mt-32 px-4 sm:px-6 xl:px-28 ">
       <div class="text-center xl:text-left">
         <h2 class="text-2xl text-primary-950/70 dark:text-primary-200/70">
           {Label1}
@@ -219,10 +255,10 @@ const {
       </div>
       <div>
         <a
-          href={buttonLink}
-          class="bg-[#476735] dark:bg-[#C5DCA9] hover:bg-[#476735]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-10 py-2 text-lg font-medium text-white transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+          href={buttonLink1}
+          class="bg-gray-100 dark:bg-[#C5DCA9] hover:bg-[#F2F3EE]/70 dark:hover:bg-[#C5DCA9]/70 focus-visible:outline-primary-600 dark:focus-visible:outline-primary-400 dark:text-primary-950 inline-flex items-center justify-center rounded-full border border-transparent px-10 py-2 text-lg font-medium text-green-500 transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
         >
-          {buttonLabel}
+          {buttonLabel1}
         </a>
       </div>
     </div>

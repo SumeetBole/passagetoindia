@@ -32,10 +32,10 @@ const team = [
   <div class="mx-auto max-w-2xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
     <div class="sm:space-8 space-y-12">
       <h2 class="text-center text-2xl font-medium tracking-tight sm:text-4xl">{m.about_team_heading()}</h2>
-      <ul role="list" class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      <ul role="list" class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3 ">
         {
           team.map((item) => (
-            <li class="border-primary-900/10 dark:border-primary-300/10 bg-primary-500/10 dark:bg-primary-400/10 rounded-3xl border px-6 py-8">
+            <li class="border-primary-900/10 dark:border-primary-300/10 bg-primary-500/10 dark:bg-primary-400/10 rounded-3xl border px-6 py-8  group block ">
               <a
                 href={lang + item.href}
                 class="space-y-6"
@@ -46,8 +46,8 @@ const team = [
                   width={400}
                   height={400}
                   class="mx-auto h-auto w-32 rounded-3xl"/>
-                <div class="text-center">
-                  <h3 class="text-xl font-medium text-primary-950/70 dark:text-primary-200/70  hover:underline hover:text-[#476735] dark:hover:dark:text-[#C5DCA9]">{item.name}</h3>
+                <div class="text-center ">
+                  <h3 class="text-xl font-medium text-primary-950/70 dark:text-primary-200/70 group-hover:underline group-hover:text-[#476735] dark:group-hover:dark:text-[#C5DCA9]">{item.name}</h3>
                   <p class="text-primary-950/70 dark:text-primary-200/70 text-base">{item.job}</p>
                 </div>
               </a>
