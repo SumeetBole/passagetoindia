@@ -266,5 +266,14 @@
   "tranquil_trails_days": "14 days",
   "tranquil_trails_label_1": "Ready for Tranquility? Plan your serene adventure.",
   "sacred_steps_label_1": "Ready to embrace the divine? Plan your piligrimage.",
-  "quite_quests_label_2": "Contact us for more information."
+  "quite_quests_label_2": "Contact us for more information.",
+  "site_title": "Paraglide + Astro Example",
+  "site_description": "A simple example of using Paraglide with Astro",
+  "follow_us_on": "Follow us on {site}",
+  "view_on": "View on {site}",
+  "all_rights_reserved": "All rights reserved",
+  "count": "The current count is {count}",
+  "english": "English",
+  "german": "German",
+  "page_not_found": "Page not found"
 }
